@@ -1,0 +1,366 @@
+/* =========================================================
+   PORTFOLIO DATA — MANISH PATIL
+   Verified from Manish_Patil_Resume & GitHub (@ManishPatil2005)
+   ========================================================= */
+
+window.PORTFOLIO_DATA = {
+  profile: {
+    name: "Manish Patil",
+    github: "ManishPatil2005",
+    linkedin: "https://linkedin.com/in/manish-patil",
+    email: "manishpatiljnec05@gmail.com",
+    phone: "+91 9503144155",
+    location: "Chh. Sambhajinagar, MH, India",
+    roles: [
+      "Cybersecurity Enthusiast",
+      "Cloud & DevSecOps Engineer",
+      "AI & Graph-RAG Innovator",
+      "Kernel & eBPF Systems Builder",
+      "Open Source Contributor",
+      "Technical Leader & Communicator"
+    ]
+  },
+
+  aboutTimeline: [
+    {
+      year: "2023 – 2027",
+      title: "B.Tech in Computer Science & Engineering",
+      org: "MGM University, JNEC College",
+      desc: "Specializing in Systems Security, Cloud Architecture, and Applied AI. Honors Research in Cloud OSS Configuration Auditing."
+    },
+    {
+      year: "2024 – 2026",
+      title: "Technical & Documentation Leadership",
+      org: "Blackbox AI Mavericks · TEDxMGMU · Swayambhu",
+      desc: "Head/Coordinator for Swayambhu Tech Event (2025, 2026); Documentation & Management at TEDxMGMU and Blackbox AI Mavericks Club."
+    },
+    {
+      year: "Apr – Oct 2025",
+      title: "Data Science Intern",
+      org: "Unified Mentor",
+      desc: "Built real-time stock market analysis & ML forecasting pipelines (Linear Regression, Random Forest, LSTM) on live TCS.NS financial feeds."
+    },
+    {
+      year: "Feb – Oct 2026",
+      title: "Cybersecurity & AWS Cloud Internships",
+      org: "SecurWires & EWB Edutech Pvt. Ltd.",
+      desc: "Executed VAPT, SIEM log analysis, incident response workflows, and hardened AWS VPC/IAM cloud topologies."
+    }
+  ],
+
+  skills: [
+    {
+      category: "Programming & Systems",
+      items: [
+        { name: "Python", level: 95 },
+        { name: "TypeScript / JavaScript", level: 90 },
+        { name: "Rust (Tokio / Safe Systems)", level: 82 },
+        { name: "C++ / Java", level: 80 },
+        { name: "SQL", level: 85 }
+      ]
+    },
+    {
+      category: "Cybersecurity & Forensics",
+      items: [
+        { name: "Network Security & VAPT", level: 92 },
+        { name: "SOC / SIEM & Log Analysis", level: 90 },
+        { name: "Threat Hunting & Incident Response", level: 89 },
+        { name: "Linux eBPF LSM & Kernel Defense", level: 86 },
+        { name: "Digital Forensics & Blockchain Intel", level: 88 }
+      ]
+    },
+    {
+      category: "Cloud & DevOps",
+      items: [
+        { name: "AWS (VPC, IAM, CloudFormation)", level: 90 },
+        { name: "Docker & Kubernetes", level: 86 },
+        { name: "Terraform (IaC)", level: 85 },
+        { name: "GitHub Actions & Jenkins CI/CD", level: 88 },
+        { name: "Azure & GCP Fundamentals", level: 80 }
+      ]
+    },
+    {
+      category: "AI, Data & Web Engineering",
+      items: [
+        { name: "RAG / Graph-RAG (Ollama, Chroma)", level: 91 },
+        { name: "PyTorch Geometric & Z3 SMT", level: 84 },
+        { name: "Next.js 15 / React / Vite", level: 90 },
+        { name: "FastAPI / Node.js", level: 88 }
+      ]
+    },
+    {
+      category: "Management & Leadership",
+      items: [
+        { name: "Project Management & Delivery", level: 92 },
+        { name: "Technical Documentation", level: 95 },
+        { name: "Team Leadership & Coordination", level: 93 },
+        { name: "Communication & Presentation", level: 91 }
+      ]
+    }
+  ],
+
+  radar: {
+    labels: ["Systems & Code", "Cybersecurity", "Cloud & DevOps", "AI & Data", "Leadership"],
+    values: [90, 93, 88, 89, 94]
+  },
+
+  projects: [
+    {
+      id: "aegiskernel",
+      title: "AegisKernel — Threat-Hunting & Kernel Deception",
+      categories: ["Security", "Research"],
+      status: "Flagship · Active",
+      github: "https://github.com/ManishPatil2005/AegisKernel",
+      liveDemo: "https://github.com/ManishPatil2005/AegisKernel#readme",
+      stack: ["Rust", "eBPF LSM", "Z3 SMT", "PyTorch Geometric", "Redpanda", "Firecracker", "Next.js 15"],
+      metrics: "Sub-millisecond syscall hook · RFC 6962 HMAC-SHA256 tamper-evident audit",
+      problem: "User-space EDR agents are blind to kernel-level rootkits and suffer high false-positive alert fatigue during lateral movement.",
+      architecture: `[Linux Kernel eBPF LSM CO-RE Hooks]
+          │  (execve / connect / ptrace)
+          ▼
+[Safe Rust (Tokio) Ingest] ──▶ [Redpanda Event Bus]
+          │                           │
+          ▼                           ▼
+[Z3 SMT Policy Verifier]    [PyTorch Geometric GNN]
+          │                           │
+          └───────────┬───────────────┘
+                      ▼
+       [Firecracker MicroVM Deception Shunt]
+                      │
+                      ▼
+    [RFC 6962 HMAC-SHA256 Merkle Log + Next.js 15 UI]`,
+      security: "Zero-trust syscall containment via Firecracker MicroVMs; cryptographic non-repudiation using RFC 6962 HMAC-SHA256 Merkle trees; memory-safe Rust ingestion.",
+      achievements: [
+        "Architected kernel-level defense using Linux eBPF LSM CO-RE hooks.",
+        "Integrated Z3 SMT formal verification to eliminate contradictory firewall/syscall rules.",
+        "Built real-time deception shunting into isolated Firecracker MicroVMs."
+      ],
+      lessons: "CO-RE (Compile Once – Run Everywhere) BTF metadata is essential for portable kernel instrumentation across Linux distributions."
+    },
+    {
+      id: "cloudsec-rag",
+      title: "CloudSec-RAG — Multi-Cloud AI Security Engine",
+      categories: ["Security", "Cloud", "AI"],
+      status: "B.Tech CSE · 28/28 Tests",
+      github: "https://github.com/ManishPatil2005/cloudsec-rag",
+      liveDemo: "https://github.com/ManishPatil2005/cloudsec-rag#readme",
+      stack: ["Python", "Hybrid BM25", "Graph-RAG", "Terraform", "Kubernetes", "AWS/Azure/GCP"],
+      metrics: "28/28 passing tests · 84% token reduction · Zero-hallucination triage",
+      problem: "LLM security assistants frequently hallucinate IAM policies or Terraform fixes, risking production outages and privilege escalation.",
+      architecture: `[AWS / Azure / GCP / K8s IaC & State]
+          │
+          ▼
+[Hybrid BM25 + Graph-RAG Retriever] ──(84% token reduction)
+          │
+          ▼
+[OWASP LLM01 Prompt-Injection Guard]
+          │
+          ▼
+[Reachability Simulator] ──▶ [Deterministic Patch + Paired Rollback]`,
+      security: "Built-in OWASP LLM01 prompt-injection sanitization, deterministic reachability verification before patch generation, and automatic paired rollback scripts.",
+      achievements: [
+        "Engineered grounded multi-cloud triage across AWS, Azure, GCP, and Kubernetes.",
+        "Achieved 84% token reduction via Hybrid BM25 + Graph-RAG pruning.",
+        "Maintained 28/28 automated test coverage with deterministic rollback validation."
+      ],
+      lessons: "Combining lexical BM25 with graph traversal dramatically outperforms naive vector-only RAG on structured IAM/VPC policies."
+    },
+    {
+      id: "sahyog-vasp",
+      title: "SAHYOG-VASP AI — Blockchain Forensics (SIH26182)",
+      categories: ["Security", "AI", "Web"],
+      status: "SIH 2026 · 82/82 Pytest",
+      github: "https://github.com/ManishPatil2005/sih26182-vasp-attribution",
+      liveDemo: "https://github.com/ManishPatil2005/sih26182-vasp-attribution#readme",
+      stack: ["Python", "Vite", "React", "TRON", "Ethereum", "Bitcoin", "Pytest", "Bandit"],
+      metrics: "<50ms trace latency · 82/82 Pytest passing · 0 Bandit SAST issues",
+      problem: "Law enforcement investigators struggle to trace unhosted suspect crypto wallets across multi-hop peel chains to regulated VASPs in real time.",
+      architecture: `[Unhosted Suspect Wallet (TRON / ETH / BTC)]
+          │
+          ▼  (<50ms k-hop peel-chain tracer)
+[Graph Heuristic & Clustering Engine]
+          │
+          ▼
+[FIU-IND Registered VASP Attribution]
+          │
+          ▼
+[MHA/I4C Legal Output: Sec 94 BNSS / Sec 63 BSA Requisition]`,
+      security: "0 Bandit SAST vulnerabilities; strict input validation; forensically reproducible chain-of-custody exports aligned with Indian legal statutes (BNSS/BSA).",
+      achievements: [
+        "Built sub-50ms multi-chain attribution pipeline for MHA / I4C cybercrime workflows.",
+        "Automated generation of Section 94 BNSS & Section 63 BSA freezing requisitions.",
+        "Passed 82/82 Pytest suites with zero Bandit security findings."
+      ],
+      lessons: "Peel-chain heuristics require chain-specific gas/UTXO modeling to avoid false attribution at mixer and bridge boundaries."
+    },
+    {
+      id: "active-cloud-guard",
+      title: "Active Cloud Guard — OSS Auditing Framework",
+      categories: ["Cloud", "Security", "Research"],
+      status: "Honors Research · 3,480+ Tests",
+      github: "https://github.com/ManishPatil2005/active-cloud-guard-honors",
+      liveDemo: "https://github.com/ManishPatil2005/active-cloud-guard-honors#readme",
+      stack: ["Python", "Ollama", "Chroma", "Docker", "Falco", "Isolation Forest"],
+      metrics: "2,110 Linux + 1,372+ Windows tests passing · Evidence-linked audits",
+      problem: "Static cloud misconfiguration scanners miss runtime drift and lack verifiable evidence linking rules to live container/host behavior.",
+      architecture: `[Rule Baselines] + [Local Ollama + Chroma RAG]
+          │
+          ▼
+[Controlled Staging Probes (Docker)]
+          │
+          ▼
+[Falco Runtime Replay] ──▶ [Isolation Forest / Autoencoder]
+          │
+          ▼
+[Cross-Platform Evidence Report (Linux + Windows)]`,
+      security: "100% local LLM inference via Ollama + Chroma (zero external data leakage); sandboxed staging probes prevent production disruption.",
+      achievements: [
+        "Combined static rules, local RAG, staging probes, and Falco runtime replay.",
+        "Benchmarked anomaly detection with Isolation Forest & autoencoder comparators.",
+        "Validated across 2,110 Linux and 1,372+ Windows automated test cases."
+      ],
+      lessons: "Cross-platform OS testing (Linux + Windows) early in CI catches path, permission, and syscall assumptions before release."
+    },
+    {
+      id: "aws-vpc-peering",
+      title: "AWS Dual-VPC Zero-Trust Peering Architecture",
+      categories: ["Cloud", "Security"],
+      status: "Production IaC · NIST 800-207",
+      github: "https://github.com/ManishPatil2005/aws-vpc-peering-architecture",
+      liveDemo: "https://github.com/ManishPatil2005/aws-vpc-peering-architecture#readme",
+      stack: ["AWS", "Terraform", "CloudFormation", "GitHub Actions", "VPC Flow Logs"],
+      metrics: "10.10.0.0/16 ↔ 10.20.0.0/16 · /32 host-level isolation · NIST SP 800-207",
+      problem: "Over-permissive CIDR peering rules expose entire private subnets to lateral movement if a single workload is compromised.",
+      architecture: `[VPC-A: 10.10.0.0/16] ══(Peering + /32 SG Rules)══ [VPC-B: 10.20.0.0/16]
+          │                                                    │
+[Longest Prefix Match Routing]                       [Automated VPC Flow Logs]
+          │                                                    │
+          └──────────────▶ [NIST SP 800-207 Audit Trail] ◀─────┘`,
+      security: "Enforces /32 host-level security group rules, Longest Prefix Match routing tables, and automated VPC Flow Logs for full packet visibility.",
+      achievements: [
+        "Codified reproducible dual-VPC zero-trust topology in Terraform & CloudFormation.",
+        "Automated CI validation checks via GitHub Actions.",
+        "Aligned network segmentation controls with NIST SP 800-207."
+      ],
+      lessons: "Explicit /32 micro-segmentation paired with automated Flow Logs makes lateral-movement detection trivial."
+    },
+    {
+      id: "phishintel",
+      title: "PhishIntel.ai — Zero-Network Phishing Intelligence",
+      categories: ["Security", "Web"],
+      status: "Live · 30/30 CI Checks",
+      github: "https://github.com/ManishPatil2005/phishing-url-awareness",
+      liveDemo: "https://github.com/ManishPatil2005/phishing-url-awareness#readme",
+      stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Zod", "RFC 3986"],
+      metrics: "Zero-egress static analysis · 9 parallel heuristics · 30/30 CI checks",
+      problem: "Traditional URL scanners detonate links over the network, leaking user-submitted URLs and risking SSRF or tracking.",
+      architecture: `[Untrusted URL Input] ──▶ [Zod Schema + RFC 3986 Parser]
+                                    │
+         ┌──────────────────────────┼──────────────────────────┐
+         ▼                          ▼                          ▼
+[Punycode Homoglyph]       [Typosquatting Engine]     [IPv4 / Port Checks]
+         └──────────────────────────┼──────────────────────────┘
+                                    ▼
+                    [Deterministic Risk Score (0-100)]`,
+      security: "Zero-egress architecture guarantees no external DNS/HTTP lookups; immune to SSRF and tracking pixels.",
+      achievements: [
+        "Implemented RFC 3986 decomposition with 9 parallel static heuristics.",
+        "Detected Punycode IDN homoglyph attacks and brand typosquatting client-side.",
+        "Achieved 30/30 passing CI verification checks."
+      ],
+      lessons: "Deterministic static heuristics can catch 85%+ of phishing patterns instantaneously without privacy trade-offs."
+    },
+    {
+      id: "city-wallet-mvp",
+      title: "City Wallet MVP — Generative Demand-Steering",
+      categories: ["Web", "AI"],
+      status: "HackNation 2026 · GDPR Zero-PII",
+      github: "https://github.com/ManishPatil2005/city-wallet-mvp",
+      liveDemo: "https://github.com/ManishPatil2005/city-wallet-mvp#readme",
+      stack: ["React 18", "Vite", "Node.js", "JWT", "GenUI"],
+      metrics: "90+ parameterized GenUI cards · Zero-PII GDPR compliant",
+      problem: "Hyper-local commerce platforms rely on invasive PII tracking to personalize offers, violating user privacy.",
+      architecture: `[Contextual City Signals (No PII)]
+          │
+          ▼
+[GenUI Card Synthesizer (90+ Templates)]
+          │
+          ▼
+[Cryptographically Signed JWT Redemption] ──▶ [Merchant Campaign Console]`,
+      security: "Strict zero-PII architecture; cryptographically signed JWT tokens prevent offer replay and tampering.",
+      achievements: [
+        "Synthesized 90+ parameterized GenUI cards for real-time local demand steering.",
+        "Built live merchant campaign controls with JWT-backed redemption.",
+        "Delivered at HackNation 2026 with full GDPR zero-PII compliance."
+      ],
+      lessons: "Ephemeral context + cryptographic tokens can replace invasive user profiling."
+    }
+  ],
+
+  experience: [
+    {
+      period: "Sept 2026 – Oct 2026",
+      role: "Cyber Security & AWS Cloud Intern",
+      org: "EWB Edutech Private Limited",
+      desc: "Designed and audited AWS cloud architectures (VPC, IAM least-privilege policies, CloudFormation), hardened Linux instances, and implemented cloud security monitoring."
+    },
+    {
+      period: "Feb 2026 – May 2026",
+      role: "Cybersecurity Intern",
+      org: "SecurWires",
+      desc: "Performed Vulnerability Assessment & Penetration Testing (VAPT), SIEM log correlation, threat hunting, and incident response documentation."
+    },
+    {
+      period: "Apr 2025 – Oct 2025",
+      role: "Data Science Intern",
+      org: "Unified Mentor",
+      desc: "Built a real-time stock market analysis and ML forecasting pipeline (Linear Regression, Random Forest, LSTM) on live TCS.NS financial data using yfinance."
+    },
+    {
+      period: "2025 – 2026",
+      role: "Head / Coordinator — Swayambhu Tech Event",
+      org: "MGM University, JNEC",
+      desc: "Led cross-functional student teams, event operations, speaker coordination, and technical tracks for flagship college tech symposium."
+    },
+    {
+      period: "2024 – 2026",
+      role: "Documentation & Management Lead",
+      org: "TEDxMGMU & Blackbox AI Mavericks Club",
+      desc: "Directed technical documentation, editorial workflows, and operational management for TEDxMGMU (2025–2026) and Blackbox AI Mavericks (2024–2026)."
+    },
+    {
+      period: "2014 – Present",
+      role: "Shotokan Karate Black Belt Dan-1 Instructor",
+      org: "World Karate Federation (WKF)",
+      desc: "Certified Black Belt Dan-1 Instructor; National Championship Gold Medalist (2016) & International Akshay Kumar Championship Bronze Medalist (2014)."
+    }
+  ],
+
+  achievements: [
+    {
+      type: "Certification",
+      title: "Cisco Introduction to Cybersecurity",
+      desc: "Verified foundation in network defense, threat landscapes, cryptography, and cyber operations."
+    },
+    {
+      type: "Workshop & Hands-On Lab",
+      title: "IEEE 2-Day Cybersecurity, Forensics & VAPT",
+      desc: "Intensive hands-on training in Digital Forensics, Vulnerability Assessment, and Penetration Testing."
+    },
+    {
+      type: "Hackathon",
+      title: "Smart India Hackathon 2026 (SIH26182) & HackNation 2026",
+      desc: "Built SAHYOG-VASP AI blockchain forensics for MHA/I4C and City Wallet MVP zero-PII GenUI platform."
+    },
+    {
+      type: "Conferences (2025)",
+      title: "KubeCon India · AWS Summit India · API Conf Pune",
+      desc: "Active participant in cloud-native Kubernetes, AWS security, API architecture, and NLPC-2025 (IETE Pune & COEP)."
+    },
+    {
+      type: "National & International Sports",
+      title: "Shotokan Karate Gold & Bronze Medalist",
+      desc: "Black Belt Dan-1 Instructor; National Gold (2016) & International Akshay Kumar Champ Bronze (2014)."
+    }
+  ]
+};
