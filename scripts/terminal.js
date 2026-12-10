@@ -71,12 +71,13 @@
     }
 
     if (cmd === "theme") {
-      const valid = ["nexus", "windows", "linux"];
+      const valid = ["mac", "windows", "linux", "nexus"];
       if (valid.includes(arg)) {
-        window.setPortfolioTheme(arg);
-        outputEl.textContent += `Switched theme to '${arg}'.\n`;
+        const target = arg === "nexus" ? "mac" : arg;
+        window.setPortfolioTheme(target);
+        outputEl.textContent += `Switched theme to '${target}'.\n`;
       } else {
-        outputEl.textContent += "Usage: /theme nexus | windows | linux\n";
+        outputEl.textContent += "Usage: /theme mac | windows | linux\n";
       }
       return;
     }
@@ -126,7 +127,7 @@
           "  /ebpf-status        - Kernel telemetry & AegisKernel status",
           "  /resume             - Download Manish_Patil_Resume.pdf",
           "  /contact            - Phone, Email, LinkedIn, GitHub",
-          "  /theme <name>       - Switch theme: nexus | windows | linux",
+          "  /theme <name>       - Switch theme: mac | windows | linux",
           "  /clear              - Clear terminal"
         ].join("\n"),
       whoami: () =>

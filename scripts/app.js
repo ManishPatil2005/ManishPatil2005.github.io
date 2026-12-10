@@ -9,23 +9,24 @@
   // 1. THEME SWITCHER
   // -------------------------------------------------------
   window.setPortfolioTheme = function (themeName) {
-    document.documentElement.setAttribute("data-theme", themeName);
-    localStorage.setItem("manish_portfolio_theme", themeName);
+    const resolved = themeName === "nexus" ? "mac" : themeName;
+    document.documentElement.setAttribute("data-theme", resolved);
+    localStorage.setItem("manish_portfolio_theme", resolved);
 
     document.querySelectorAll(".theme-btn").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.themeTarget === themeName);
+      btn.classList.toggle("active", btn.dataset.themeTarget === resolved);
     });
 
     if (typeof window.renderSkillRadar === "function") {
       setTimeout(window.renderSkillRadar, 60);
     }
 
-    if (themeName === "linux") {
+    if (resolved === "linux") {
       setTimeout(() => document.getElementById("linux-input")?.focus(), 80);
     }
   };
 
-  const savedTheme = localStorage.getItem("manish_portfolio_theme") || "nexus";
+  const savedTheme = localStorage.getItem("manish_portfolio_theme") || "mac";
   window.setPortfolioTheme(savedTheme);
 
   document.querySelectorAll(".theme-btn").forEach((btn) => {

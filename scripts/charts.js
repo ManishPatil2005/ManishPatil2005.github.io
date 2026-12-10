@@ -17,8 +17,8 @@ window.renderSkillRadar = function () {
   const w = canvas.width;
   const h = canvas.height;
   const cx = w / 2;
-  const cy = h / 2 + 6;
-  const radius = Math.min(w, h) * 0.34;
+  const cy = h / 2 + 8;
+  const radius = Math.min(w, h) * 0.24;
   const sides = labels.length;
 
   ctx.clearRect(0, 0, w, h);

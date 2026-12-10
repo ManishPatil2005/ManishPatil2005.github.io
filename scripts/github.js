@@ -36,20 +36,6 @@
     ]
   };
 
-  function renderHeatmap() {
-    const el = document.getElementById("github-heatmap");
-    if (!el) return;
-    const cells = 26 * 7; // 26 weeks x 7 days compact view
-    let html = "";
-    for (let i = 0; i < cells; i++) {
-      const seed = Math.sin(i * 12.9898) * 43758.5453;
-      const r = seed - Math.floor(seed);
-      const lvl = r > 0.85 ? "l4" : r > 0.65 ? "l3" : r > 0.42 ? "l2" : r > 0.2 ? "l1" : "l0";
-      html += `<span class="hm-cell ${lvl}" title="Engineering commit activity"></span>`;
-    }
-    el.innerHTML = html;
-  }
-
   function renderDashboard(data, isLive) {
     const statsEl = document.getElementById("github-stats");
     const langsEl = document.getElementById("github-langs");
@@ -108,7 +94,6 @@
   }
 
   async function fetchLiveGitHub() {
-    renderHeatmap();
     try {
       const cached = localStorage.getItem(CACHE_KEY);
       if (cached) {
