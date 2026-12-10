@@ -1,0 +1,240 @@
+/* =========================================================
+   3-THEME ENGINE: LIQUID MAC NEXUS | RETRO WINDOWS | LINUX
+   ========================================================= */
+
+:root {
+  --transition-theme: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.3s ease,
+    border-color 0.35s ease,
+    box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", Consolas, monospace;
+}
+
+/* ---------------------------------------------------------
+   THEME 1: LIQUID MAC NEXUS (Apple Liquid Glass & Water)
+   --------------------------------------------------------- */
+html[data-theme="nexus"] {
+  --bg-primary: #030712;
+  --bg-secondary: rgba(6, 12, 26, 0.45);
+  --bg-surface: rgba(255, 255, 255, 0.045);
+  --bg-surface-solid: #0b1324;
+  --bg-elevated: rgba(255, 255, 255, 0.07);
+  --text-primary: #f8fafc;
+  --text-secondary: rgba(226, 232, 240, 0.78);
+  --text-muted: rgba(148, 163, 184, 0.68);
+  --accent-primary: #5eead4;
+  --accent-secondary: #38bdf8;
+  --accent-warn: #fde047;
+  --accent-danger: #fb7185;
+  --border-color: rgba(255, 255, 255, 0.13);
+  --border-strong: rgba(94, 234, 212, 0.42);
+  --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+  --win-title-bg: transparent;
+  --win-title-text: #e2e8f0;
+  --radius-card: 22px;
+  --shadow-card: var(--glass-specular), 0 20px 50px rgba(0, 0, 0, 0.42);
+  --body-font: var(--font-sans);
+}
+
+/* Flowing Water / Liquid Caustic Background (Visible in Nexus) */
+.liquid-ocean-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  background: radial-gradient(circle at 50% 0%, #0b1d3a 0%, #030712 72%);
+}
+
+html[data-theme="nexus"] .liquid-ocean-bg {
+  opacity: 1;
+}
+
+.liquid-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.42;
+  will-change: transform;
+}
+
+.orb-1 {
+  width: 520px;
+  height: 520px;
+  top: -120px;
+  left: -80px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.65), rgba(14, 165, 233, 0.08));
+  animation: liquidDrift1 18s ease-in-out infinite alternate;
+}
+
+.orb-2 {
+  width: 480px;
+  height: 480px;
+  top: 28%;
+  right: -110px;
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.55), rgba(16, 185, 129, 0.05));
+  animation: liquidDrift2 22s ease-in-out infinite alternate;
+}
+
+.orb-3 {
+  width: 560px;
+  height: 560px;
+  bottom: -160px;
+  left: 25%;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.45), rgba(56, 189, 248, 0.05));
+  animation: liquidDrift3 25s ease-in-out infinite alternate;
+}
+
+@keyframes liquidDrift1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(90px, 70px) scale(1.14); }
+}
+
+@keyframes liquidDrift2 {
+  0% { transform: translate(0, 0) scale(1.05); }
+  100% { transform: translate(-100px, -60px) scale(0.92); }
+}
+
+@keyframes liquidDrift3 {
+  0% { transform: translate(0, 0) scale(0.96); }
+  100% { transform: translate(70px, -85px) scale(1.12); }
+}
+
+/* ---------------------------------------------------------
+   THEME 2: RETRO WINDOWS (Win95 / WinXP Classic)
+   --------------------------------------------------------- */
+html[data-theme="windows"] {
+  --bg-primary: #008080;
+  --bg-secondary: #006d6d;
+  --bg-surface: #c0c0c0;
+  --bg-surface-solid: #c0c0c0;
+  --bg-elevated: #dfdfdf;
+  --text-primary: #111111;
+  --text-secondary: #222222;
+  --text-muted: #444444;
+  --accent-primary: #000080;
+  --accent-secondary: #0066cc;
+  --accent-warn: #b45309;
+  --accent-danger: #b91c1c;
+  --border-color: #808080;
+  --border-strong: #000000;
+  --win-title-bg: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+  --win-title-text: #ffffff;
+  --radius-card: 0px;
+  --shadow-card: inset 1.5px 1.5px 0 #ffffff, inset -1.5px -1.5px 0 #404040, 4px 4px 0 rgba(0, 0, 0, 0.35);
+  --body-font: "Tahoma", "MS Sans Serif", "Segoe UI", sans-serif;
+}
+
+.win-wallpaper {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  background-color: #3a6ea5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%2323569e'/%3E%3Cstop offset='60%25' stop-color='%236ea8e5'/%3E%3Cstop offset='100%25' stop-color='%23bfe0ff'/%3E%3C/linearGradient%3E%3ClinearGradient id='hill1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%235cb82a'/%3E%3Cstop offset='100%25' stop-color='%232e6e12'/%3E%3C/linearGradient%3E%3ClinearGradient id='hill2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%2374d13b'/%3E%3Cstop offset='100%25' stop-color='%233d8a19'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='800' fill='url(%23sky)'/%3E%3Cg fill='%23ffffff' opacity='0.85'%3E%3Cellipse cx='220' cy='150' rx='95' ry='32'/%3E%3Cellipse cx='270' cy='135' rx='65' ry='28'/%3E%3Cellipse cx='860' cy='190' rx='120' ry='35'/%3E%3Cellipse cx='920' cy='175' rx='75' ry='26'/%3E%3C/g%3E%3Cpath d='M0 540 Q350 430 720 530 T1200 490 L1200 800 L0 800 Z' fill='url(%23hill1)'/%3E%3Cpath d='M0 600 Q450 510 900 610 T1200 570 L1200 800 L0 800 Z' fill='url(%23hill2)'/%3E%3C/svg%3E");
+  background-size: cover;
+  background-position: center;
+}
+
+html[data-theme="windows"] .win-wallpaper {
+  opacity: 1;
+}
+
+html[data-theme="windows"] body {
+  padding-bottom: 46px;
+}
+
+html[data-theme="windows"] .os-window {
+  border: 2px solid #000000;
+  box-shadow: inset 2px 2px 0 #ffffff, inset -2px -2px 0 #808080, 5px 5px 0 rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="windows"] .section-alt {
+  background: transparent;
+}
+
+html[data-theme="windows"] .site-header {
+  top: 0;
+  background: #c0c0c0;
+  border-bottom: 2px solid #808080;
+  box-shadow: inset 0 1px 0 #ffffff;
+  border-radius: 0;
+  margin: 0;
+  max-width: none;
+}
+
+html[data-theme="windows"] .gradient-text {
+  background: none;
+  -webkit-text-fill-color: #000080;
+  color: #000080;
+}
+
+html[data-theme="windows"] .btn-primary {
+  background: #000080;
+  color: #ffffff;
+  border: 2px outset #dfdfdf;
+  border-radius: 0;
+}
+
+html[data-theme="windows"] .btn-secondary,
+html[data-theme="windows"] .btn-outline,
+html[data-theme="windows"] .btn-ghost {
+  background: #c0c0c0;
+  color: #111111;
+  border: 2px outset #ffffff;
+  border-radius: 0;
+}
+
+/* ---------------------------------------------------------
+   THEME 3: LINUX TERMINAL (Code-Only Shell)
+   --------------------------------------------------------- */
+html[data-theme="linux"] {
+  --bg-primary: #030806;
+  --bg-secondary: #06100c;
+  --bg-surface: rgba(6, 18, 13, 0.92);
+  --bg-surface-solid: #06120d;
+  --bg-elevated: rgba(10, 28, 20, 0.9);
+  --text-primary: #d1fae5;
+  --text-secondary: #6ee7b7;
+  --text-muted: #34d399;
+  --accent-primary: #00ff88;
+  --accent-secondary: #22d3ee;
+  --accent-warn: #facc15;
+  --accent-danger: #fb7185;
+  --border-color: rgba(0, 255, 136, 0.28);
+  --border-strong: rgba(0, 255, 136, 0.65);
+  --win-title-bg: linear-gradient(90deg, #041b11, #063320);
+  --win-title-text: #00ff88;
+  --radius-card: 4px;
+  --shadow-card: 0 0 24px rgba(0, 255, 136, 0.12);
+  --body-font: var(--font-mono);
+}
+
+.linux-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+  background-image:
+    linear-gradient(rgba(0, 255, 136, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 136, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+html[data-theme="linux"] .linux-overlay {
+  opacity: 1;
+}
+
+html[data-theme="linux"] .site-header {
+  border-radius: 0;
+  margin: 0;
+  max-width: none;
+  background: rgba(3, 8, 6, 0.92);
+}
