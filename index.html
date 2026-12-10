@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="nexus">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manish Patil — Developer, Security Researcher, Cloud Engineer &amp; Technical Leader</title>
+  <meta name="description" content="Portfolio of Manish Patil — B.Tech CSE (2027), Cybersecurity Researcher, Cloud &amp; DevOps Engineer, AI Systems Builder, and Technical Leader. Explore eBPF kernel security, multi-cloud RAG, blockchain forensics, and live GitHub telemetry." />
+  <meta name="keywords" content="Manish Patil, Cybersecurity Portfolio, Cloud Engineer, eBPF, Rust, Python, AWS, Kubernetes, DevSecOps, AI Security, Smart India Hackathon, MGM University JNEC" />
+  <meta name="author" content="Manish Patil" />
+  <meta property="og:title" content="Manish Patil — Developer, Security Researcher &amp; Cloud Engineer" />
+  <meta property="og:description" content="Hybrid Windows, Linux &amp; Pac-Man themed interactive engineering &amp; cybersecurity portfolio." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0f1c" />
+
+  <!-- Structured Data for ATS & Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manish Patil",
+    "jobTitle": "Software Developer, Cybersecurity Researcher & Cloud Engineer",
+    "url": "https://github.com/ManishPatil2005",
+    "email": "mailto:manishpatiljnec05@gmail.com",
+    "telephone": "+919503144155",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chh. Sambhajinagar",
+      "addressRegion": "MH",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "MGM University, JNEC College"
+    },
+    "sameAs": [
+      "https://github.com/ManishPatil2005",
+      "https://linkedin.com/in/manish-patil"
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/themes.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Boot Screen Overlay (Fast, skippable) -->
+  <div id="boot-screen" class="boot-screen" aria-hidden="true">
+    <div class="boot-terminal">
+      <div class="boot-header">
+        <span class="boot-badge">AEGIS-BIOS v4.2</span>
+        <span>MANISH_PATIL // MULTI-OS PORTFOLIO KERNEL</span>
+      </div>
+      <div id="boot-log" class="boot-log"></div>
+      <div class="boot-footer">
+        <div class="boot-progress-wrap">
+          <div id="boot-progress" class="boot-progress"></div>
+        </div>
+        <button id="skip-boot" class="btn-skip-boot" type="button">Skip Boot [ESC]</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Liquid Scroll Flow Progress Stream (Visible in Nexus Theme) -->
+  <div class="liquid-scroll-bar" aria-hidden="true">
+    <div id="liquid-scroll-fill" class="liquid-scroll-fill"></div>
+  </div>
+
+  <!-- Liquid Ocean Water Background (Visible in Nexus Theme) -->
+  <div class="liquid-ocean-bg" aria-hidden="true">
+    <div class="liquid-orb orb-1"></div>
+    <div class="liquid-orb orb-2"></div>
+    <div class="liquid-orb orb-3"></div>
+    <div id="liquid-cursor" class="liquid-cursor"></div>
+  </div>
+
+  <!-- Retro Windows Wallpaper Layer (Visible in Windows Theme) -->
+  <div class="win-wallpaper" aria-hidden="true"></div>
+
+  <!-- Linux Matrix / Scanline Layer (Visible in Linux Theme) -->
+  <div class="linux-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation & Theme Switcher Bar -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#hero" class="brand" aria-label="Manish Patil Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">manish<span class="accent">.patil</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#github">GitHub</a>
+        <a href="#cybersecurity">CyberSOC</a>
+        <a href="#experience">Experience</a>
+        <a href="#achievements">Awards</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Top Bar Networking Icons (Clickable with Details) -->
+        <div class="top-net-bar" aria-label="Direct Contact &amp; Networking Links">
+          <a href="https://github.com/ManishPatil2005" target="_blank" rel="noopener noreferrer" class="top-net-link" title="GitHub: github.com/ManishPatil2005">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            <span class="net-label">GitHub</span>
+          </a>
+          <a href="https://linkedin.com/in/manish-patil" target="_blank" rel="noopener noreferrer" class="top-net-link" title="LinkedIn: linkedin.com/in/manish-patil">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            <span class="net-label">LinkedIn</span>
+          </a>
+          <a href="tel:+919503144155" class="top-net-link" title="Call: +91 9503144155">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="net-label">+91 9503144155</span>
+          </a>
+          <a href="mailto:manishpatiljnec05@gmail.com" class="top-net-link" title="Email: manishpatiljnec05@gmail.com">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span class="net-label">manishpatiljnec05@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- Theme Switcher -->
+        <div class="theme-switcher" role="group" aria-label="Switch Portfolio Theme">
+          <button type="button" class="theme-btn active" data-theme-target="nexus" title="Cyber Nexus (Combined)">
+            <span class="theme-dot dot-nexus"></span>
+            <span class="theme-label">Nexus</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-target="windows" title="Retro Windows 95/XP">
+            <span class="theme-dot dot-win"></span>
+            <span class="theme-label">Windows</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-target="linux" title="Linux Terminal">
+            <span class="theme-dot dot-linux"></span>
+            <span class="theme-label">Linux</span>
+          </button>
+        </div>
+
+        <button type="button" id="open-terminal-btn" class="icon-action-btn" title="Open Interactive Linux Terminal (~)">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="4 17 10 11 4 5"></polyline>
+            <line x1="12" y1="19" x2="20" y2="19"></line>
+          </svg>
+          <span>Shell</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       FUNCTIONAL WINDOWS 95/XP DESKTOP & FILE EXPLORER
+       (Active when Windows theme is selected)
+       ========================================================= -->
+  <section id="win-desktop-workspace" class="win-desktop-workspace" aria-label="Windows Desktop Environment">
+    <div class="win-icons-grid">
+      <button type="button" class="win-shortcut" data-explorer-path="root">
+        <div class="win-icon win-icon-pc"></div>
+        <span>My Computer</span>
+      </button>
+      <button type="button" class="win-shortcut" data-explorer-path="details">
+        <div class="win-icon win-icon-user"></div>
+        <span>My Details</span>
+      </button>
+      <button type="button" class="win-shortcut" data-explorer-path="journey">
+        <div class="win-icon win-icon-folder"></div>
+        <span>Journey</span>
+      </button>
+      <button type="button" class="win-shortcut" data-explorer-path="events">
+        <div class="win-icon win-icon-folder"></div>
+        <span>Events Attended</span>
+      </button>
+      <button type="button" class="win-shortcut" data-explorer-path="projects">
+        <div class="win-icon win-icon-folder"></div>
+        <span>Projects (7)</span>
+      </button>
+      <button type="button" class="win-shortcut" data-explorer-path="skills">
+        <div class="win-icon win-icon-shield"></div>
+        <span>Skills &amp; Certs</span>
+      </button>
+      <a href="assets/Manish_Patil_Resume.pdf" download="Manish_Patil_Resume.pdf" class="win-shortcut">
+        <div class="win-icon win-icon-doc"></div>
+        <span>Resume.pdf</span>
+      </a>
+      <button type="button" class="win-shortcut" id="win-shortcut-term">
+        <div class="win-icon win-icon-cmd"></div>
+        <span>CMD.exe</span>
+      </button>
+    </div>
+
+    <!-- Interactive Windows File Explorer Window -->
+    <div id="win-explorer" class="win-explorer os-window" role="region" aria-label="Windows File Explorer">
+      <div class="win-titlebar">
+        <span class="win-title" id="win-explorer-title">Exploring — C:\ManishPatil</span>
+        <div class="win-controls">
+          <button type="button" id="win-exp-min" title="Minimize">_</button>
+          <button type="button" id="win-exp-max" title="Maximize / Restore">□</button>
+          <button type="button" id="win-exp-close" title="Close">×</button>
+        </div>
+      </div>
+
+      <div class="win-exp-menubar">
+        <button type="button" class="win-menu-item" data-explorer-path="root">File</button>
+        <button type="button" class="win-menu-item" data-explorer-path="details">My Details</button>
+        <button type="button" class="win-menu-item" data-explorer-path="journey">Journey</button>
+        <button type="button" class="win-menu-item" data-explorer-path="events">Events</button>
+        <button type="button" class="win-menu-item" data-explorer-path="projects">Projects</button>
+        <button type="button" class="win-menu-item" id="win-view-fullpage">Full Web View</button>
+      </div>
+
+      <div class="win-exp-toolbar">
+        <button type="button" id="win-exp-back" class="win-tool-btn">← Back</button>
+        <button type="button" id="win-exp-up" class="win-tool-btn">↑ Up</button>
+        <div class="win-address-bar">
+          <span>Address:</span>
+          <input id="win-address-input" type="text" readonly value="C:\ManishPatil" aria-label="Explorer Address Bar" />
+        </div>
+      </div>
+
+      <div class="win-exp-split">
+        <aside class="win-exp-tree" aria-label="Folder Tree">
+          <button type="button" class="tree-node active" data-explorer-path="root">🖥 C:\ManishPatil</button>
+          <button type="button" class="tree-node" data-explorer-path="details">👤 My Details</button>
+          <button type="button" class="tree-node" data-explorer-path="journey">🧭 Journey</button>
+          <button type="button" class="tree-node" data-explorer-path="events">🎤 Events Attended</button>
+          <button type="button" class="tree-node" data-explorer-path="projects">📁 Projects (7)</button>
+          <button type="button" class="tree-node" data-explorer-path="skills">🛡 Skills &amp; Certs</button>
+          <a href="assets/Manish_Patil_Resume.pdf" download="Manish_Patil_Resume.pdf" class="tree-node">📄 Resume.pdf</a>
+        </aside>
+
+        <div class="win-exp-content" id="win-exp-content">
+          <!-- Populated dynamically by windows.js -->
+        </div>
+      </div>
+
+      <div class="win-exp-statusbar">
+        <span id="win-exp-status">6 object(s) · Manish Patil Portfolio Explorer</span>
+        <span>Local Disk (C:)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       COMMAND-ONLY LINUX TERMINAL WORKSPACE
+       (Active when Linux theme is selected)
+       ========================================================= -->
+  <section id="linux-workspace" class="linux-workspace" aria-label="Linux Command-Only Terminal">
+    <div class="linux-shell-window os-window">
+      <div class="win-titlebar">
+        <span class="win-title">manish@aegis-sec: ~ (code-only bash)</span>
+        <span class="linux-hint-badge">Type /help · Tab: Autocomplete · ↑/↓: History</span>
+      </div>
+      <div id="linux-output" class="linux-output"></div>
+      <form id="linux-form" class="linux-input-row">
+        <label for="linux-input" class="terminal-prompt">manish@aegis-sec:~$</label>
+        <input id="linux-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type /help to access all commands..." />
+      </form>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content os-window">
+          <div class="win-titlebar">
+            <span class="win-title">C:\Users\ManishPatil\portfolio.exe — [Verified Candidate]</span>
+            <div class="win-controls" aria-hidden="true">
+              <span>_</span><span>□</span><span>×</span>
+            </div>
+          </div>
+          <div class="os-window-body">
+            <div class="hero-status-row">
+              <span class="status-pill">
+                <span class="pulse-dot"></span>
+                Open to Internships &amp; Full-Time Roles (2027 Grad)
+              </span>
+              <span class="location-pill">Chh. Sambhajinagar, MH, India</span>
+            </div>
+
+            <p class="hero-kicker">Developer. Security Researcher. Cloud Engineer. Builder. Leader.</p>
+            <h1 class="hero-title">
+              Hi, I'm <span class="gradient-text">Manish Patil</span>
+            </h1>
+
+            <div class="typing-row" aria-live="polite">
+              <span class="prompt-prefix">manish@aegis:~$</span>
+              <span id="typed-role" class="typed-role">Cybersecurity Enthusiast</span>
+              <span class="cursor-blink">|</span>
+            </div>
+
+            <p class="hero-summary">
+              B.Tech Computer Science &amp; Engineering student at <strong>MGM University, JNEC College</strong> architecting
+              kernel-level eBPF threat-hunting engines, zero-hallucination multi-cloud RAG security platforms,
+              sub-50ms blockchain forensics pipelines, and zero-trust AWS topologies — backed by leadership across
+              tech events, documentation teams, and Shotokan Karate (Black Belt Dan-1).
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="assets/Manish_Patil_Resume.pdf" download="Manish_Patil_Resume.pdf" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                Download Resume
+              </a>
+              <a href="#projects" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+                View Projects
+              </a>
+              <a href="https://github.com/ManishPatil2005" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                View GitHub
+              </a>
+              <a href="#contact" class="btn btn-ghost">Contact Me</a>
+            </div>
+
+            <!-- Networking Apps Dock with Icons -->
+            <div class="social-dock" aria-label="Networking &amp; Social Links">
+              <a href="https://github.com/ManishPatil2005" target="_blank" rel="noopener noreferrer" class="social-chip" title="GitHub">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://linkedin.com/in/manish-patil" target="_blank" rel="noopener noreferrer" class="social-chip" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:manishpatiljnec05@gmail.com" class="social-chip" title="Email">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>Email</span>
+              </a>
+              <a href="tel:+919503144155" class="social-chip" title="Phone">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+91 9503144155</span>
+              </a>
+              <a href="https://tryhackme.com" target="_blank" rel="noopener noreferrer" class="social-chip" title="TryHackMe / Security Labs">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Security Labs</span>
+              </a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-chip" title="X / Twitter">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span>X / Tech</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professional Photo & Live Telemetry Card -->
+        <div class="hero-visual os-window">
+          <div class="win-titlebar">
+            <span class="win-title">/usr/bin/identity_card --verify</span>
+            <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+          </div>
+          <div class="os-window-body identity-card">
+            <div class="avatar-frame">
+              <div class="avatar-ring"></div>
+              <div class="avatar-monogram" aria-label="Manish Patil Profile Photo Area">
+                <span>MP</span>
+                <small>SEC · CLOUD · AI</small>
+              </div>
+              <span class="avatar-badge" title="Shotokan Karate Black Belt Dan-1">Dan-1 Black Belt</span>
+            </div>
+
+            <div class="recruiter-metrics">
+              <div class="metric-box">
+                <span class="metric-val">7+</span>
+                <span class="metric-lbl">Flagship Systems</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val">3</span>
+                <span class="metric-lbl">Tech Internships</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val">3,480+</span>
+                <span class="metric-lbl">Automated Tests</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-val">&lt;50ms</span>
+                <span class="metric-lbl">Pipeline Latency</span>
+              </div>
+            </div>
+
+            <div class="os-dual-badge">
+              <span><strong>OS Fluency:</strong> Windows (Win95/XP/11/AD) &amp; Linux (eBPF, Kali, Ubuntu)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ cat /etc/manish/about.md</span>
+          <h2>Engineering Vision, Background &amp; Leadership</h2>
+          <p>Bridging low-level systems security, cloud-native architecture, and high-trust team execution.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="os-window about-card">
+            <div class="win-titlebar">
+              <span class="win-title">mission_and_vision.txt</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body">
+              <div class="about-blocks">
+                <div class="about-block">
+                  <h3>Education &amp; Foundation</h3>
+                  <p><strong>MGM University, JNEC College</strong> — B.Tech in Computer Science &amp; Engineering (Expected 2027), Chh. Sambhajinagar, MH, India. Focused on systems programming, network security, cloud infrastructure, and applied AI.</p>
+                </div>
+                <div class="about-block">
+                  <h3>Technical Vision &amp; Personal Mission</h3>
+                  <p>Security should be <strong>provable, deterministic, and built into the kernel and cloud fabric</strong> — not bolted on after an incident. My mission is to build autonomous defense systems that combine eBPF telemetry, formal verification (Z3 SMT), and grounded AI (Graph-RAG) with zero-hallucination guardrails.</p>
+                </div>
+                <div class="about-block">
+                  <h3>Career Objective &amp; Leadership Philosophy</h3>
+                  <p>Targeting high-impact roles in <strong>Cloud Security, DevSecOps, Security Engineering, and Systems Software</strong>. Having led tech events (Swayambhu), managed documentation at TEDxMGMU &amp; Blackbox AI Mavericks, and instructed as a Shotokan Karate Black Belt Dan-1, I lead with calm under pressure, crisp documentation, and ownership.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="os-window timeline-card">
+            <div class="win-titlebar">
+              <span class="win-title">journey_timeline.log</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body">
+              <div class="mini-timeline" id="about-timeline">
+                <!-- Populated by app.js / data.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX SECTION -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ ./skills --matrix --radar</span>
+          <h2>Multi-Domain Skill Matrix</h2>
+          <p>Full-stack engineering depth paired with offensive/defensive cybersecurity, multi-cloud DevOps, and executive communication.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="os-window radar-panel">
+            <div class="win-titlebar">
+              <span class="win-title">competency_radar.canvas</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body radar-body">
+              <canvas id="skills-radar" width="380" height="360" aria-label="Skill Competency Radar Chart"></canvas>
+              <p class="radar-caption">Balanced T-shaped profile across Systems, CyberSOC, Cloud/DevOps, AI/ML, and Technical Leadership.</p>
+            </div>
+          </div>
+
+          <div class="skills-categories" id="skills-grid">
+            <!-- Populated by data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ ls -la ~/projects/flagship</span>
+          <h2>Flagship Engineering &amp; Security Projects</h2>
+          <p>Click any project to inspect its <strong>Problem Statement, Architecture Diagram, Security Considerations, Metrics &amp; Lessons Learned</strong>.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="All">All (7)</button>
+          <button type="button" class="filter-btn" data-filter="Security">Security</button>
+          <button type="button" class="filter-btn" data-filter="Cloud">Cloud</button>
+          <button type="button" class="filter-btn" data-filter="AI">AI</button>
+          <button type="button" class="filter-btn" data-filter="Web">Web</button>
+          <button type="button" class="filter-btn" data-filter="Research">Research</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated by data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB LIVE DASHBOARD SECTION -->
+    <section id="github" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ gh api users/ManishPatil2005</span>
+          <h2>Live GitHub Activity &amp; Engineering Telemetry</h2>
+          <p>Real-time integration with the GitHub REST API for <code>@ManishPatil2005</code>.</p>
+        </div>
+
+        <div class="github-stats-row" id="github-stats">
+          <!-- Populated by github.js -->
+        </div>
+
+        <div class="github-grid">
+          <div class="os-window">
+            <div class="win-titlebar">
+              <span class="win-title">contribution_heatmap.sh</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body">
+              <div class="heatmap-header">
+                <span>52-Week Engineering &amp; Commit Pulse</span>
+                <span class="heatmap-legend">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</span>
+              </div>
+              <div id="github-heatmap" class="github-heatmap" aria-label="GitHub Contribution Graph"></div>
+              <div class="lang-bar-wrap">
+                <h4>Top Languages Across Repositories</h4>
+                <div id="github-langs" class="lang-bars"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="os-window">
+            <div class="win-titlebar">
+              <span class="win-title">recent_activity_and_pinned.json</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body">
+              <h4>Pinned &amp; Active Repositories</h4>
+              <div id="github-pinned" class="github-pinned-list"></div>
+              <h4 class="mt-16">Recent Public Events</h4>
+              <div id="github-activity" class="github-activity-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CYBERSECURITY COMMAND CENTER SECTION -->
+    <section id="cybersecurity" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ sudo aegis-soc --dashboard</span>
+          <h2>Cybersecurity Command Center (Blue &amp; Red Team)</h2>
+          <p>Interactive SOC workflow visualization, eBPF kernel telemetry, VAPT labs, and blockchain forensics capabilities.</p>
+        </div>
+
+        <div class="soc-grid">
+          <div class="os-window soc-panel">
+            <div class="win-titlebar">
+              <span class="win-title">SOC_Pipeline_Workflow.sim</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body">
+              <div class="soc-pipeline" id="soc-pipeline">
+                <div class="soc-stage active" data-stage="ingest">
+                  <span class="stage-num">01</span>
+                  <strong>Telemetry Ingest</strong>
+                  <small>eBPF LSM · VPC Flow Logs · Falco</small>
+                </div>
+                <div class="soc-arrow">→</div>
+                <div class="soc-stage" data-stage="detect">
+                  <span class="stage-num">02</span>
+                  <strong>Threat Hunting &amp; SIEM</strong>
+                  <small>Z3 SMT · Graph-RAG · PyTorch Geo</small>
+                </div>
+                <div class="soc-arrow">→</div>
+                <div class="soc-stage" data-stage="respond">
+                  <span class="stage-num">03</span>
+                  <strong>Active Containment</strong>
+                  <small>Firecracker Shunt · IAM Rollback</small>
+                </div>
+                <div class="soc-arrow">→</div>
+                <div class="soc-stage" data-stage="forensics">
+                  <span class="stage-num">04</span>
+                  <strong>Forensics &amp; Reporting</strong>
+                  <small>RFC 6962 Log · Sec 94 BNSS</small>
+                </div>
+              </div>
+
+              <div class="soc-live-feed">
+                <div class="feed-header">
+                  <span class="pulse-dot"></span>
+                  <span>Simulated Kernel &amp; Cloud Telemetry Stream</span>
+                  <button type="button" id="toggle-soc-stream" class="btn-mini">Pause</button>
+                </div>
+                <div id="soc-log-stream" class="soc-log-stream" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="os-window soc-panel">
+            <div class="win-titlebar">
+              <span class="win-title">Blue_Red_Capabilities.cfg</span>
+              <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+            </div>
+            <div class="os-window-body">
+              <div class="team-split">
+                <div class="team-box blue-team">
+                  <h4>Blue Team &amp; Defense</h4>
+                  <ul>
+                    <li>Linux eBPF LSM CO-RE syscall monitoring</li>
+                    <li>SOC / SIEM log analysis &amp; threat hunting</li>
+                    <li>Falco runtime replay &amp; anomaly detection</li>
+                    <li>NIST SP 800-207 Zero-Trust VPC architecture</li>
+                    <li>RFC 6962 cryptographic audit logging</li>
+                  </ul>
+                </div>
+                <div class="team-box red-team">
+                  <h4>Red Team, VAPT &amp; Forensics</h4>
+                  <ul>
+                    <li>Vulnerability Assessment &amp; Pen Testing (VAPT)</li>
+                    <li>OWASP LLM01 prompt-injection defense testing</li>
+                    <li>Digital Forensics &amp; Chain-of-Custody</li>
+                    <li>Multi-chain Blockchain Attribution (TRON/ETH/BTC)</li>
+                    <li>RFC 3986 Phishing &amp; Homoglyph Analysis</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="security-tools-wrap">
+                <h4>Security &amp; Forensics Arsenal</h4>
+                <div class="tool-pills">
+                  <span>eBPF / Falco</span><span>Z3 SMT</span><span>Firecracker</span>
+                  <span>Wireshark</span><span>Nmap</span><span>Burp Suite</span>
+                  <span>Bandit SAST</span><span>AWS IAM / VPC</span><span>Terraform</span>
+                  <span>Ollama / Chroma</span><span>Pytest / Zod</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & LEADERSHIP SECTION -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ git log --graph --all --decorate</span>
+          <h2>Internships, Leadership &amp; Experience</h2>
+          <p>Hands-on industry internships in Cybersecurity, Cloud, and Data Science alongside campus &amp; athletic leadership.</p>
+        </div>
+
+        <div class="experience-timeline" id="experience-timeline">
+          <!-- Populated by data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS, CERTIFICATIONS & CONFERENCES -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ cat /var/log/achievements.json</span>
+          <h2>Certifications, Hackathons, Conferences &amp; Awards</h2>
+          <p>Verified technical credentials, national hackathons, community conferences, and championship discipline.</p>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid">
+          <!-- Populated by data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & RECRUITER CTA SECTION -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="os-window contact-window">
+          <div class="win-titlebar">
+            <span class="win-title">recruiter_connect.exe — Direct Dispatch</span>
+            <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
+          </div>
+          <div class="os-window-body contact-grid">
+            <div class="contact-info">
+              <span class="section-tag">$ ssh manish@hire-ready</span>
+              <h2>Let's Build Secure, Scalable Systems Together</h2>
+              <p>
+                Whether you're hiring for <strong>Security Engineering, Cloud/DevSecOps, Software Development, or AI Systems</strong>,
+                I'm ready to contribute from day one. Download my ATS-ready resume or reach out directly.
+              </p>
+              <div class="contact-links">
+                <a href="mailto:manishpatiljnec05@gmail.com" class="contact-item">
+                  <strong>Email:</strong> manishpatiljnec05@gmail.com
+                </a>
+                <a href="tel:+919503144155" class="contact-item">
+                  <strong>Phone:</strong> +91 9503144155
+                </a>
+                <a href="https://linkedin.com/in/manish-patil" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <strong>LinkedIn:</strong> linkedin.com/in/manish-patil
+                </a>
+                <a href="https://github.com/ManishPatil2005" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <strong>GitHub:</strong> github.com/ManishPatil2005
+                </a>
+              </div>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <label for="c-name">Your Name / Recruiter</label>
+                <input id="c-name" type="text" required placeholder="Jane Doe (Engineering Recruiter)" />
+              </div>
+              <div class="form-row">
+                <label for="c-email">Email</label>
+                <input id="c-email" type="email" required placeholder="jane@company.com" />
+              </div>
+              <div class="form-row">
+                <label for="c-msg">Message</label>
+                <textarea id="c-msg" rows="4" required placeholder="Role, team, or interview details..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send via Email Client</button>
+              <p id="contact-status" class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <strong>Manish Patil</strong> · Chh. Sambhajinagar, MH, India · Built with Windows &amp; Linux Dual-OS Architecture</p>
+      <div class="footer-actions">
+        <button type="button" id="replay-boot-btn" class="link-btn">Replay Boot</button>
+        <a href="#top" class="link-btn">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Retro Windows Taskbar (Visible in Windows Theme) -->
+  <div class="win-taskbar" aria-label="Windows Taskbar">
+    <button type="button" id="win-start-btn" class="win-start-btn">
+      <span class="win-flag" aria-hidden="true">⊞</span>
+      <strong>Start</strong>
+    </button>
+    <div class="win-task-items">
+      <button type="button" id="win-task-explorer" class="win-task-pill active">📁 File Explorer</button>
+      <button type="button" class="win-task-pill" data-explorer-path="details">👤 My Details</button>
+      <button type="button" class="win-task-pill" data-explorer-path="journey">🧭 Journey</button>
+      <button type="button" class="win-task-pill" data-explorer-path="events">🎤 Events</button>
+      <button type="button" class="win-task-pill" data-explorer-path="projects">🚀 Projects</button>
+      <button type="button" id="win-task-term" class="win-task-pill">C:\CMD.exe</button>
+    </div>
+    <div class="win-tray">
+      <span id="win-clock">10:55 PM</span>
+    </div>
+  </div>
+
+  <!-- Retro Windows Start Menu -->
+  <div id="win-start-menu" class="win-start-menu" hidden>
+    <div class="win-start-sidebar"><span>MANISH<strong>95</strong></span></div>
+    <div class="win-start-list">
+      <button type="button" data-explorer-path="root">📁 File Explorer (C:\)</button>
+      <button type="button" data-explorer-path="details">👤 My Details</button>
+      <button type="button" data-explorer-path="journey">🧭 Journey</button>
+      <button type="button" data-explorer-path="events">🎤 Events Attended</button>
+      <button type="button" data-explorer-path="projects">🚀 Projects (7)</button>
+      <button type="button" data-explorer-path="skills">🛡 Skills &amp; Certs</button>
+      <hr />
+      <a href="assets/Manish_Patil_Resume.pdf" download="Manish_Patil_Resume.pdf">📄 Download Resume.pdf</a>
+      <button type="button" id="start-open-term">💻 Run CMD.exe</button>
+    </div>
+  </div>
+
+  <!-- Project Deep-Dive Modal -->
+  <div id="project-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-proj-title">
+    <div class="modal-backdrop" data-close-modal="project-modal"></div>
+    <div class="modal-dialog os-window">
+      <div class="win-titlebar">
+        <span class="win-title" id="modal-proj-title">Project Details</span>
+        <button type="button" class="win-close-btn" data-close-modal="project-modal" aria-label="Close modal">×</button>
+      </div>
+      <div class="os-window-body modal-body" id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Linux Terminal Modal -->
+  <div id="terminal-modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Interactive Linux Terminal">
+    <div class="modal-backdrop" data-close-modal="terminal-modal"></div>
+    <div class="modal-dialog terminal-dialog os-window">
+      <div class="win-titlebar">
+        <span class="win-title">manish@aegis-sec: ~ (bash)</span>
+        <button type="button" class="win-close-btn" data-close-modal="terminal-modal" aria-label="Close terminal">×</button>
+      </div>
+      <div class="terminal-body">
+        <div id="terminal-output" class="terminal-output"></div>
+        <form id="terminal-form" class="terminal-input-row">
+          <label for="terminal-input" class="terminal-prompt">manish@aegis:~$</label>
+          <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type 'help', 'whoami', 'projects', 'theme linux', 'nmap'..." />
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/charts.js"></script>
+  <script src="scripts/github.js"></script>
+  <script src="scripts/terminal.js"></script>
+  <script src="scripts/windows.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
