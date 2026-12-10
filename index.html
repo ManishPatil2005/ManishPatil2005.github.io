@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="nexus">
+<html lang="en" data-theme="mac">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -130,9 +130,9 @@
 
         <!-- Theme Switcher -->
         <div class="theme-switcher" role="group" aria-label="Switch Portfolio Theme">
-          <button type="button" class="theme-btn active" data-theme-target="nexus" title="Cyber Nexus (Combined)">
+          <button type="button" class="theme-btn active" data-theme-target="mac" title="Liquid Mac Glass">
             <span class="theme-dot dot-nexus"></span>
-            <span class="theme-label">Nexus</span>
+            <span class="theme-label">Mac</span>
           </button>
           <button type="button" class="theme-btn" data-theme-target="windows" title="Retro Windows 95/XP">
             <span class="theme-dot dot-win"></span>
@@ -526,32 +526,27 @@
         <div class="github-grid">
           <div class="os-window">
             <div class="win-titlebar">
-              <span class="win-title">contribution_heatmap.sh</span>
+              <span class="win-title">languages_and_events.sh</span>
               <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
             </div>
             <div class="os-window-body">
-              <div class="heatmap-header">
-                <span>52-Week Engineering &amp; Commit Pulse</span>
-                <span class="heatmap-legend">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</span>
-              </div>
-              <div id="github-heatmap" class="github-heatmap" aria-label="GitHub Contribution Graph"></div>
               <div class="lang-bar-wrap">
                 <h4>Top Languages Across Repositories</h4>
                 <div id="github-langs" class="lang-bars"></div>
               </div>
+              <h4 class="mt-16">Recent Public Events</h4>
+              <div id="github-activity" class="github-activity-list"></div>
             </div>
           </div>
 
           <div class="os-window">
             <div class="win-titlebar">
-              <span class="win-title">recent_activity_and_pinned.json</span>
+              <span class="win-title">pinned_repositories.json</span>
               <div class="win-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
             </div>
             <div class="os-window-body">
               <h4>Pinned &amp; Active Repositories</h4>
               <div id="github-pinned" class="github-pinned-list"></div>
-              <h4 class="mt-16">Recent Public Events</h4>
-              <div id="github-activity" class="github-activity-list"></div>
             </div>
           </div>
         </div>
