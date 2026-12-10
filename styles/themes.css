@@ -1,5 +1,5 @@
 /* =========================================================
-   3-THEME ENGINE: LIQUID MAC NEXUS | RETRO WINDOWS | LINUX
+   3-THEME ENGINE: LIQUID MAC | RETRO WINDOWS | LINUX
    ========================================================= */
 
 :root {
@@ -12,9 +12,9 @@
 }
 
 /* ---------------------------------------------------------
-   THEME 1: LIQUID MAC NEXUS (Apple Liquid Glass & Water)
+   THEME 1: LIQUID MAC (Apple Liquid Glass & Water)
    --------------------------------------------------------- */
-html[data-theme="nexus"] {
+html[data-theme="mac"] {
   --bg-primary: #030712;
   --bg-secondary: rgba(6, 12, 26, 0.45);
   --bg-surface: rgba(255, 255, 255, 0.045);
@@ -49,7 +49,7 @@ html[data-theme="nexus"] {
   background: radial-gradient(circle at 50% 0%, #0b1d3a 0%, #030712 72%);
 }
 
-html[data-theme="nexus"] .liquid-ocean-bg {
+html[data-theme="mac"] .liquid-ocean-bg {
   opacity: 1;
 }
 
