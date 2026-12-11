@@ -12,11 +12,11 @@ window.PORTFOLIO_DATA = {
     phone: "+91 9503144155",
     location: "Chh. Sambhajinagar, MH, India",
     roles: [
-      "Cybersecurity Enthusiast",
-      "Cloud & DevSecOps Engineer",
-      "AI & Graph-RAG Innovator",
-      "Kernel & eBPF Systems Builder",
-      "Open Source Contributor",
+      "AI Engineer & Software Engineer",
+      "AI in Cloud Security & Cybersecurity",
+      "Vibe Coding with AI Agents (Build · Deploy · Secure)",
+      "Cybersecurity Researcher & DevSecOps",
+      "Cloud & eBPF Systems Builder",
       "Technical Leader & Communicator"
     ]
   },
@@ -80,21 +80,24 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      category: "AI, Data & Web Engineering",
+      category: "AI, Vibe Coding & Web Engineering",
       items: [
+        { name: "AI Engineering & Agentic Workflows", level: 92 },
+        { name: "AI in Cloud Security & Cybersecurity", level: 93 },
+        { name: "Vibe Coding w/ AI Agents (Build, Deploy, Secure)", level: 94 },
         { name: "RAG / Graph-RAG (Ollama, Chroma)", level: 91 },
         { name: "PyTorch Geometric & Z3 SMT", level: 84 },
-        { name: "Next.js 15 / React / Vite", level: 90 },
-        { name: "FastAPI / Node.js", level: 88 }
+        { name: "Next.js 15 / React / FastAPI / Node.js", level: 90 }
       ]
     },
     {
-      category: "Management & Leadership",
+      category: "Management, Office & Industry",
       items: [
         { name: "Project Management & Delivery", level: 92 },
-        { name: "Technical Documentation", level: 95 },
-        { name: "Team Leadership & Coordination", level: 93 },
-        { name: "Communication & Presentation", level: 91 }
+        { name: "MS Office Suite (Word, Excel, PowerPoint)", level: 94 },
+        { name: "Technical Documentation & Reporting", level: 95 },
+        { name: "Team Leadership & Communication", level: 93 },
+        { name: "Cross-Tech Industry Adaptability", level: 92 }
       ]
     }
   ],
