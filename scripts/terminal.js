@@ -83,11 +83,8 @@
     }
 
     if (cmd === "resume") {
-      const a = document.createElement("a");
-      a.href = "assets/Manish_Patil_Resume.pdf";
-      a.download = "Manish_Patil_Resume.pdf";
-      a.click();
-      outputEl.textContent += "Downloading Manish_Patil_Resume.pdf...\n";
+      window.open("assets/Manish_Patil_Resume.pdf", "_blank", "noopener");
+      outputEl.textContent += "Opening Manish_Patil_Resume.pdf...\n";
       return;
     }
 

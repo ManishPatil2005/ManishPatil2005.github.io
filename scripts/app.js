@@ -148,9 +148,10 @@
             <div class="proj-stack">
               ${p.stack.slice(0, 5).map((t) => `<span>${t}</span>`).join("")}
             </div>
-            <div class="proj-actions">
+            <div class="proj-actions" style="flex-wrap:wrap">
               <button type="button" class="btn btn-primary btn-sm" data-open-project="${p.id}">Architecture &amp; Details</button>
               <a href="${p.github}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub ↗</a>
+              <a href="${p.liveDemo}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Live ↗</a>
             </div>
           </div>
         </article>`

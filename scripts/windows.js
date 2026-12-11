@@ -100,6 +100,7 @@
           <div class="win-doc-box"><strong>Lessons Learned:</strong><br/>${p.lessons}</div>
           <div class="win-doc-actions">
             <a href="${p.github}" target="_blank" rel="noopener noreferrer" class="win-btn-3d">Open on GitHub ↗</a>
+            <a href="${p.liveDemo}" target="_blank" rel="noopener noreferrer" class="win-btn-3d">Live Link ↗</a>
             <button type="button" class="win-btn-3d" data-explorer-path="projects">← Back to Projects</button>
           </div>
         </div>
@@ -135,7 +136,7 @@
             <div class="win-icon win-icon-shield"></div>
             <span>Skills &amp; Certs</span>
           </button>
-          <a href="assets/Manish_Patil_Resume.pdf" download="Manish_Patil_Resume.pdf" class="win-folder-item">
+          <a href="assets/Manish_Patil_Resume.pdf" target="_blank" rel="noopener noreferrer" class="win-folder-item">
             <div class="win-icon win-icon-doc"></div>
             <span>Manish_Patil_Resume.pdf</span>
           </a>
@@ -164,7 +165,7 @@
             Shotokan Karate (WKF) Black Belt Dan-1 Instructor · National Championship Gold (2016) &amp; International Akshay Kumar Champ Bronze (2014).
           </div>
           <div class="win-doc-actions">
-            <a href="assets/Manish_Patil_Resume.pdf" download="Manish_Patil_Resume.pdf" class="win-btn-3d">Download Resume.pdf</a>
+            <a href="assets/Manish_Patil_Resume.pdf" target="_blank" rel="noopener noreferrer" class="win-btn-3d">View Resume.pdf</a>
             <button type="button" class="win-btn-3d" data-explorer-path="projects">View Projects →</button>
           </div>
         </div>
