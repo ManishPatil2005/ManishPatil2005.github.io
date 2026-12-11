@@ -153,7 +153,7 @@
             <p><strong>Phone:</strong> <a href="tel:+919503144155">${data.profile.phone}</a></p>
             <p><strong>Email:</strong> <a href="mailto:${data.profile.email}">${data.profile.email}</a></p>
             <p><strong>GitHub:</strong> <a href="https://github.com/${data.profile.github}" target="_blank" rel="noopener noreferrer">github.com/${data.profile.github}</a></p>
-            <p><strong>LinkedIn:</strong> <a href="${data.profile.linkedin}" target="_blank" rel="noopener noreferrer">linkedin.com/in/manish-patil</a></p>
+            <p><strong>LinkedIn:</strong> <a href="${data.profile.linkedin}" target="_blank" rel="noopener noreferrer">linkedin.com/in/manish-patil-b73b74283</a></p>
           </div>
           <div class="win-doc-box">
             <strong>Core Roles:</strong><br/>

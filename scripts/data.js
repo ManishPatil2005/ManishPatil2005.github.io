@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
   profile: {
     name: "Manish Patil",
     github: "ManishPatil2005",
-    linkedin: "https://linkedin.com/in/manish-patil",
+    linkedin: "https://www.linkedin.com/in/manish-patil-b73b74283/",
     email: "manishpatiljnec05@gmail.com",
     phone: "+91 9503144155",
     location: "Chh. Sambhajinagar, MH, India",
