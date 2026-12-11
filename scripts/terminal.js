@@ -115,7 +115,7 @@
           "  /whoami | /details  - Personal details, education & credentials",
           "  /journey            - Engineering, internship & leadership timeline",
           "  /events             - Conferences, hackathons & events attended",
-          "  /projects           - List all 7 flagship projects",
+          "  /projects           - List all 9 flagship projects",
           "  /cat <project-id>   - Inspect full architecture & security (e.g. /cat aegiskernel)",
           "  /skills             - Programming, Cybersecurity, Cloud, AI & Management",
           "  /experience         - Internships & leadership roles",
@@ -129,7 +129,7 @@
         ].join("\n"),
       whoami: () =>
         `Name      : ${data.profile.name}\n` +
-        `Education : MGM University, JNEC College — B.Tech CSE (Expected 2027)\n` +
+        `Education : MGM University, JNEC College — B.Tech in Computer Science & Engineering (Honors with Research, Expected 2027)\n` +
         `Location  : ${data.profile.location}\n` +
         `Phone     : ${data.profile.phone}\n` +
         `Email     : ${data.profile.email}\n` +

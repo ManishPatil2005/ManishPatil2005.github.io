@@ -24,7 +24,7 @@ window.PORTFOLIO_DATA = {
   aboutTimeline: [
     {
       year: "2023 – 2027",
-      title: "B.Tech in Computer Science & Engineering",
+      title: "B.Tech in Computer Science & Engineering (Honors with Research)",
       org: "MGM University, JNEC College",
       desc: "Specializing in Systems Security, Cloud Architecture, and Applied AI. Honors Research in Cloud OSS Configuration Auditing."
     },
@@ -82,9 +82,10 @@ window.PORTFOLIO_DATA = {
     {
       category: "AI, Vibe Coding & Web Engineering",
       items: [
-        { name: "AI Engineering & Agentic Workflows", level: 92 },
+        { name: "LangChain, LangGraph, MCP & Multi-Agent Orchestration", level: 92 },
         { name: "AI in Cloud Security & Cybersecurity", level: 93 },
         { name: "Vibe Coding w/ AI Agents (Build, Deploy, Secure)", level: 94 },
+        { name: "Prompt/Context Engg, LLM Guardrails & Evals", level: 91 },
         { name: "RAG / Graph-RAG (Ollama, Chroma)", level: 91 },
         { name: "PyTorch Geometric & Z3 SMT", level: 84 },
         { name: "Next.js 15 / React / FastAPI / Node.js", level: 90 }
@@ -297,6 +298,56 @@ window.PORTFOLIO_DATA = {
         "Delivered at HackNation 2026 with full GDPR zero-PII compliance."
       ],
       lessons: "Ephemeral context + cryptographic tokens can replace invasive user profiling."
+    },
+    {
+      id: "aurum",
+      title: "AURUM — Adaptive Unified Routing for Urgent Medicine",
+      categories: ["AI", "Web", "Research"],
+      status: "Final Year Major Project · Live",
+      github: "https://github.com/ManishPatil2005/AURUM",
+      liveDemo: "https://aurum-omega-rose.vercel.app",
+      stack: ["React", "Zustand", "MapLibre GL", "Node.js", "Socket.io", "FastAPI", "PostgreSQL"],
+      metrics: "Real-time WebSocket sync · Dynamic ML hospital rerouting · Live vitals",
+      problem: "Emergency ambulance dispatch lacks real-time synchronization between ambulance drivers, hospital ERCs, and patient vitals, causing fatal handoff delays.",
+      architecture: `[Ambulance Driver & Live Vitals] ══(WebSockets / Socket.io)══▶ [Node.js + FastAPI Core]
+                                                                       │
+          ┌────────────────────────────────────────────────────────────┤
+          ▼                                                            ▼
+[ML Hospital Rerouting Engine]                               [PostgreSQL + MapLibre GL]
+          │                                                            │
+          └──────────────────▶ [Hospital ERC + Patient Monitor Views] ◀┘`,
+      security: "Role-scoped WebSocket channels, strict schema validation, and decoupled service boundaries between routing and patient telemetry.",
+      achievements: [
+        "Synchronized Hospital ERC, Ambulance Driver, and Patient Monitor views in real time.",
+        "Built dynamic ML-driven hospital rerouting based on live capacity and vitals.",
+        "Delivered as Final Year Major Project (B.Tech CSE Honors with Research)."
+      ],
+      lessons: "Decoupling real-time Socket.io telemetry from ML scoring ensures sub-second UI responsiveness during network jitter."
+    },
+    {
+      id: "accessguard",
+      title: "AccessGuard — Secure Authentication & Login Monitoring",
+      categories: ["Security", "Web"],
+      status: "Live · Hardened Auth",
+      github: "https://github.com/ManishPatil2005/accessguard",
+      liveDemo: "https://accessguard-blush.vercel.app",
+      stack: ["Python 3.13+", "FastAPI", "SQLite 3", "Starlette Sessions", "Jinja2"],
+      metrics: "3-strike brute-force lockout · 100% parameterized SQL · SHA-256",
+      problem: "Web applications frequently suffer from credential stuffing, SQL injection in login flows, and lack real-time admin visibility into failed auth attempts.",
+      architecture: `[Login Request] ──▶ [FastAPI + 3-Strike Brute-Force Lockout]
+                              │
+                              ▼
+[100% Parameterized SQLite 3 + SHA-256 Hashing] ──▶ [Starlette Signed Session]
+                              │
+                              ▼
+               [Real-Time Admin Audit Dashboard]`,
+      security: "100% parameterized SQL queries prevent SQLi; 3-strike lockout mitigates brute-force attacks; SHA-256 hashing & Starlette signed sessions.",
+      achievements: [
+        "Engineered RBAC authentication with 3-strike brute-force lockout.",
+        "Enforced 100% parameterized SQL queries and SHA-256 credential hashing.",
+        "Built a real-time admin audit dashboard for live login monitoring."
+      ],
+      lessons: "Baking rate-limiting and audit logging directly into the auth middleware eliminates blind spots."
     }
   ],
 

@@ -130,7 +130,7 @@
           </button>
           <button type="button" class="win-folder-item" data-explorer-path="projects">
             <div class="win-icon win-icon-folder"></div>
-            <span>Projects (7)</span>
+            <span>Projects (9)</span>
           </button>
           <button type="button" class="win-folder-item" data-explorer-path="skills">
             <div class="win-icon win-icon-shield"></div>
@@ -149,7 +149,7 @@
           <h3>Manish Patil — Personal &amp; Professional Details</h3>
           <div class="win-doc-box">
             <p><strong>Full Name:</strong> ${data.profile.name}</p>
-            <p><strong>Education:</strong> MGM University, JNEC College — B.Tech in Computer Science &amp; Engineering (Expected 2027)</p>
+            <p><strong>Education:</strong> MGM University, JNEC College — B.Tech in Computer Science &amp; Engineering (Honors with Research, Expected 2027)</p>
             <p><strong>Location:</strong> ${data.profile.location}</p>
             <p><strong>Phone:</strong> <a href="tel:+919503144155">${data.profile.phone}</a></p>
             <p><strong>Email:</strong> <a href="mailto:${data.profile.email}">${data.profile.email}</a></p>
