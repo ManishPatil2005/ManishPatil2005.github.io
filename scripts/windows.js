@@ -21,6 +21,7 @@
     details: "C:\\ManishPatil\\My Details",
     journey: "C:\\ManishPatil\\Journey",
     events: "C:\\ManishPatil\\Events Attended",
+    experience: "C:\\ManishPatil\\Experience",
     projects: "C:\\ManishPatil\\Projects",
     skills: "C:\\ManishPatil\\Skills & Certs"
   };
@@ -50,12 +51,12 @@
       {
         title: "Smart India Hackathon 2026 (SIH26182)",
         type: "National Hackathon",
-        detail: "Built SAHYOG-VASP AI — sub-50ms multi-chain blockchain forensics for MHA/I4C (82/82 Pytest passing)."
+        detail: "Competed in SIH 2026 problem statement track for MHA/I4C cybercrime intelligence & attribution."
       },
       {
         title: "HackNation 2026",
         type: "Hackathon",
-        detail: "Built City Wallet MVP — GDPR zero-PII generative demand-steering engine with 90+ GenUI cards."
+        detail: "Participated in HackNation 2026 building privacy-first generative UI commerce workflows."
       },
       {
         title: "IEEE 2-Day Cybersecurity, Digital Forensics & VAPT",
@@ -124,6 +125,10 @@
             <div class="win-icon win-icon-folder"></div>
             <span>Journey</span>
           </button>
+          <button type="button" class="win-folder-item" data-explorer-path="experience">
+            <div class="win-icon win-icon-folder"></div>
+            <span>Internships &amp; Exp</span>
+          </button>
           <button type="button" class="win-folder-item" data-explorer-path="events">
             <div class="win-icon win-icon-folder"></div>
             <span>Events Attended</span>
@@ -171,10 +176,26 @@
         </div>
       `;
     } else if (path === "journey") {
-      statusEl.textContent = `${data.aboutTimeline.length + data.experience.length} milestone(s)`;
+      statusEl.textContent = `${data.aboutTimeline.length} journey milestone(s)`;
       contentEl.innerHTML = `
         <div class="win-doc-view">
-          <h3>Engineering, Internship &amp; Leadership Journey</h3>
+          <h3>Academic &amp; Career Journey</h3>
+          ${data.aboutTimeline
+            .map(
+              (j) => `
+              <div class="win-doc-box">
+                <strong>${j.year} — ${j.title}</strong> (${j.org})<br/>
+                <span>${j.desc}</span>
+              </div>`
+            )
+            .join("")}
+        </div>
+      `;
+    } else if (path === "experience") {
+      statusEl.textContent = `${data.experience.length} completed internship(s) &amp; leadership role(s)`;
+      contentEl.innerHTML = `
+        <div class="win-doc-view">
+          <h3>Completed Internships &amp; Leadership Experience</h3>
           ${data.experience
             .map(
               (e) => `

@@ -353,22 +353,22 @@ window.PORTFOLIO_DATA = {
 
   experience: [
     {
-      period: "Sept 2026 – Oct 2026",
+      period: "Sept 2026 – Oct 2026 · Completed",
       role: "Cyber Security & AWS Cloud Intern",
       org: "EWB Edutech Private Limited",
-      desc: "Designed and audited AWS cloud architectures (VPC, IAM least-privilege policies, CloudFormation), hardened Linux instances, and implemented cloud security monitoring."
+      desc: "Completed hands-on internship designing and auditing AWS cloud architectures (VPC, IAM least-privilege policies, CloudFormation), hardening Linux instances, and implementing cloud security monitoring."
     },
     {
-      period: "Feb 2026 – May 2026",
+      period: "Feb 2026 – May 2026 · Completed",
       role: "Cybersecurity Intern",
       org: "SecurWires",
-      desc: "Performed Vulnerability Assessment & Penetration Testing (VAPT), SIEM log correlation, threat hunting, and incident response documentation."
+      desc: "Completed internship performing Vulnerability Assessment & Penetration Testing (VAPT), SIEM log correlation, threat hunting, and incident response documentation."
     },
     {
-      period: "Apr 2025 – Oct 2025",
+      period: "Apr 2025 – Oct 2025 · Completed",
       role: "Data Science Intern",
       org: "Unified Mentor",
-      desc: "Built a real-time stock market analysis and ML forecasting pipeline (Linear Regression, Random Forest, LSTM) on live TCS.NS financial data using yfinance."
+      desc: "Completed internship building a real-time stock market analysis and ML forecasting pipeline (Linear Regression, Random Forest, LSTM) on live TCS.NS financial data using yfinance."
     },
     {
       period: "2025 – 2026",
@@ -402,9 +402,9 @@ window.PORTFOLIO_DATA = {
       desc: "Intensive hands-on training in Digital Forensics, Vulnerability Assessment, and Penetration Testing."
     },
     {
-      type: "Hackathon",
+      type: "Hackathons (2026)",
       title: "Smart India Hackathon 2026 (SIH26182) & HackNation 2026",
-      desc: "Built SAHYOG-VASP AI blockchain forensics for MHA/I4C and City Wallet MVP zero-PII GenUI platform."
+      desc: "National hackathon finalist/contributor tracks focused on cybercrime intelligence (MHA/I4C) and privacy-preserving fintech."
     },
     {
       type: "Conferences (2025)",
