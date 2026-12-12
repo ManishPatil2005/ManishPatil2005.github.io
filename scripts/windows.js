@@ -217,8 +217,7 @@
             .map(
               (ev) => `
               <div class="win-doc-box">
-                <strong>[${ev.type}] ${ev.title}</strong><br/>
-                <span>${ev.detail}</span>
+                <strong>[${ev.type}] ${ev.title}</strong>
               </div>`
             )
             .join("")}
