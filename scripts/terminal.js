@@ -88,6 +88,19 @@
       return;
     }
 
+    if (cmd === "view") {
+      const target =
+        data.projects.find((item) => item.id.toLowerCase().includes(arg) || item.title.toLowerCase().includes(arg)) ||
+        (data.conductedEvents || []).find((ev) => ev.id.toLowerCase().includes(arg) || ev.title.toLowerCase().includes(arg));
+      if (target && target.image) {
+        window.openLightbox?.(target.image, target.title, target.metrics || target.summary || "");
+        outputEl.textContent += `Opening visual preview for '${target.title}'...\n`;
+      } else {
+        outputEl.textContent += `Visual '${arg}' not found. Try '/view aegiskernel' or '/view swayambhu'.\n`;
+      }
+      return;
+    }
+
     if (cmd === "cat" || cmd === "open") {
       const p = data.projects.find(
         (item) => item.id.toLowerCase().includes(arg) || item.title.toLowerCase().includes(arg)
@@ -114,15 +127,16 @@
           "Available Commands (slash or plain):",
           "  /whoami | /details  - Personal details, education & credentials",
           "  /journey            - Engineering, internship & leadership timeline",
-          "  /events             - Conferences, hackathons & events attended",
+          "  /events             - Events conducted, conferences & highlights",
           "  /projects           - List all 9 flagship projects",
           "  /cat <project-id>   - Inspect full architecture & security (e.g. /cat aegiskernel)",
+          "  /view <id>          - Open live project or event photo preview (e.g. /view swayambhu)",
           "  /skills             - Programming, Cybersecurity, Cloud, AI & Management",
-          "  /experience         - Internships & leadership roles",
+          "  /experience         - Completed internships & leadership roles",
           "  /github             - @ManishPatil2005 repositories & links",
           "  /nmap               - Simulated security posture scan",
           "  /ebpf-status        - Kernel telemetry & AegisKernel status",
-          "  /resume             - Download Manish_Patil_Resume.pdf",
+          "  /resume             - View Manish_Patil_Resume.pdf",
           "  /contact            - Phone, Email, LinkedIn, GitHub",
           "  /theme <name>       - Switch theme: mac | windows | linux",
           "  /clear              - Clear terminal"
@@ -140,16 +154,9 @@
       journey: () =>
         data.aboutTimeline.map((j) => `[${j.year}] ${j.title} (${j.org})\n  -> ${j.desc}`).join("\n"),
       events: () =>
-        [
-          "[Conference] KubeCon + CloudNativeCon India 2025",
-          "[Conference] AWS Summit India 2025",
-          "[Conference] API Conf Pune 2025",
-          "[Symposium]  NLPC-2025 (IETE Pune & COEP)",
-          "[Hackathon]  Smart India Hackathon 2026 (SIH26182 — SAHYOG-VASP AI)",
-          "[Hackathon]  HackNation 2026 (City Wallet MVP)",
-          "[Workshop]   IEEE 2-Day Cybersecurity, Digital Forensics & VAPT",
-          "[Leadership] Swayambhu Tech Event Head (2025, 2026) & TEDxMGMU"
-        ].join("\n"),
+        (data.conductedEvents || [])
+          .map((ev) => `[${ev.badge}] id=${ev.id} | ${ev.title} (${ev.date})\n  -> ${ev.summary}`)
+          .join("\n") + "\n\nTip: Run '/view swayambhu' or '/view tedx' to open event photos.",
       projects: () =>
         data.projects
           .map((p, i) => `  [${i + 1}] id=${p.id} | ${p.title}\n      ${p.metrics}\n      ${p.github}`)

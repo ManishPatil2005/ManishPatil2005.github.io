@@ -26,51 +26,6 @@
     skills: "C:\\ManishPatil\\Skills & Certs"
   };
 
-  function getEventsList() {
-    return [
-      {
-        title: "KubeCon + CloudNativeCon India 2025",
-        type: "Conference",
-        detail: "Explored Kubernetes runtime security, eBPF networking, and cloud-native observability."
-      },
-      {
-        title: "AWS Summit India 2025",
-        type: "Conference",
-        detail: "Focused on AWS VPC zero-trust architectures, IAM least-privilege, and generative AI security."
-      },
-      {
-        title: "API Conf Pune 2025",
-        type: "Conference",
-        detail: "API gateway security, schema validation, and distributed systems design."
-      },
-      {
-        title: "NLPC-2025 (IETE Pune & COEP)",
-        type: "Technical Symposium",
-        detail: "Natural Language Processing & AI systems conference."
-      },
-      {
-        title: "Smart India Hackathon 2026 (SIH26182)",
-        type: "National Hackathon",
-        detail: "Competed in SIH 2026 problem statement track for MHA/I4C cybercrime intelligence & attribution."
-      },
-      {
-        title: "HackNation 2026",
-        type: "Hackathon",
-        detail: "Participated in HackNation 2026 building privacy-first generative UI commerce workflows."
-      },
-      {
-        title: "IEEE 2-Day Cybersecurity, Digital Forensics & VAPT",
-        type: "Hands-on Workshop",
-        detail: "Intensive lab training in penetration testing, packet forensics, and vulnerability triage."
-      },
-      {
-        title: "Swayambhu Tech Event (2025, 2026) & TEDxMGMU",
-        type: "Leadership & Management",
-        detail: "Head/Coordinator for Swayambhu Tech Event; Documentation & Management for TEDxMGMU."
-      }
-    ];
-  }
-
   function renderExplorerView(path) {
     const data = window.PORTFOLIO_DATA;
     explorer.classList.remove("minimized");
@@ -90,13 +45,21 @@
       contentEl.innerHTML = `
         <div class="win-doc-view">
           <h3>${p.title}</h3>
-          <p class="win-doc-meta"><strong>Status:</strong> ${p.status} &nbsp;|&nbsp; <strong>Categories:</strong> ${p.categories.join(", ")}</p>
-          <div class="win-doc-box"><strong>Problem Statement:</strong><br/>${p.problem}</div>
+          <div class="win-split-row">
+            <button type="button" class="win-thumb-btn" data-win-lightbox="${p.image}" data-lightbox-title="${p.title}" data-lightbox-caption="${p.metrics}">
+              <img src="${p.image}" alt="${p.title}" />
+              <span>🔍 Zoom Preview</span>
+            </button>
+            <div>
+              <p class="win-doc-meta"><strong>Status:</strong> ${p.status} &nbsp;|&nbsp; <strong>Categories:</strong> ${p.categories.join(", ")}</p>
+              <div class="win-doc-box"><strong>Problem Statement:</strong><br/>${p.problem}</div>
+              <div class="win-doc-box"><strong>Metrics:</strong><br/>${p.metrics}</div>
+            </div>
+          </div>
           <div class="win-doc-box"><strong>System Architecture:</strong><pre class="win-arch-pre">${p.architecture}</pre></div>
           <div class="win-doc-box"><strong>Security Considerations:</strong><br/>${p.security}</div>
-          <div class="win-doc-box"><strong>Key Achievements &amp; Metrics:</strong>
+          <div class="win-doc-box"><strong>Key Achievements:</strong>
             <ul>${p.achievements.map((a) => `<li>${a}</li>`).join("")}</ul>
-            <p style="margin-top:6px"><em>Metrics:</em> ${p.metrics}</p>
           </div>
           <div class="win-doc-box"><strong>Lessons Learned:</strong><br/>${p.lessons}</div>
           <div class="win-doc-actions">
@@ -205,19 +168,40 @@
               </div>`
             )
             .join("")}
+          <h3 style="margin-top:14px">Verified Internship &amp; Competition Certificates</h3>
+          <div class="win-cert-row">
+            ${(data.certificates || [])
+              .map(
+                (c) => `
+                <button type="button" class="win-cert-thumb" data-win-lightbox="${c.image}" data-lightbox-title="${c.title}" data-lightbox-caption="${c.date}">
+                  <img src="${c.image}" alt="${c.title}" />
+                  <span>${c.title}</span>
+                </button>`
+              )
+              .join("")}
+          </div>
         </div>
       `;
     } else if (path === "events") {
-      const evs = getEventsList();
-      statusEl.textContent = `${evs.length} event(s) attended &amp; led`;
+      const evs = data.conductedEvents || [];
+      statusEl.textContent = `${evs.length} event(s) conducted &amp; attended`;
       contentEl.innerHTML = `
         <div class="win-doc-view">
-          <h3>Conferences, Hackathons, Workshops &amp; Events</h3>
+          <h3>Events Conducted, Conferences &amp; Field Highlights</h3>
           ${evs
             .map(
               (ev) => `
-              <div class="win-doc-box">
-                <strong>[${ev.type}] ${ev.title}</strong>
+              <div class="win-doc-box win-split-row">
+                <button type="button" class="win-thumb-btn win-thumb-sm" data-win-lightbox="${ev.image}" data-lightbox-title="${ev.title}" data-lightbox-caption="${ev.org} — ${ev.summary}">
+                  <img src="${ev.image}" alt="${ev.title}" />
+                  <span>🔍 Photo</span>
+                </button>
+                <div>
+                  <strong>[${ev.badge}] ${ev.title}</strong> (${ev.date})<br/>
+                  <div style="color:#000080;font-size:0.78rem;margin:2px 0">${ev.org}</div>
+                  <span>${ev.summary}</span>
+                  <div class="win-hl-row">${ev.highlights.map((h) => `<span>★ ${h}</span>`).join("")}</div>
+                </div>
               </div>`
             )
             .join("")}
@@ -226,15 +210,25 @@
     } else if (path === "projects") {
       statusEl.textContent = `${data.projects.length} project(s) — Click any project to inspect`;
       contentEl.innerHTML = `
-        <div class="win-folder-grid">
+        <div class="win-proj-gallery">
           ${data.projects
             .map(
               (p) => `
-              <button type="button" class="win-folder-item win-proj-file" data-explorer-path="project:${p.id}">
-                <div class="win-icon win-icon-exe"></div>
-                <span>${p.title.split("—")[0].trim()}.exe</span>
-                <small>${p.categories.join(" · ")}</small>
-              </button>`
+              <div class="win-doc-box win-split-row">
+                <button type="button" class="win-thumb-btn win-thumb-sm" data-explorer-path="project:${p.id}">
+                  <img src="${p.image}" alt="${p.title}" />
+                </button>
+                <div>
+                  <strong>${p.title}</strong>
+                  <div style="color:#000080;font-size:0.76rem;margin:2px 0">${p.status} · ${p.categories.join(" · ")}</div>
+                  <div style="font-size:0.8rem;margin-bottom:6px">${p.problem}</div>
+                  <div class="win-doc-actions">
+                    <button type="button" class="win-btn-3d" data-explorer-path="project:${p.id}">Details &amp; Arch</button>
+                    <a href="${p.github}" target="_blank" rel="noopener noreferrer" class="win-btn-3d">GitHub ↗</a>
+                    <a href="${p.liveDemo}" target="_blank" rel="noopener noreferrer" class="win-btn-3d">Live ↗</a>
+                  </div>
+                </div>
+              </div>`
             )
             .join("")}
         </div>
@@ -282,6 +276,14 @@
         const startMenu = document.getElementById("win-start-menu");
         if (startMenu) startMenu.hidden = true;
         navigateTo(target);
+      });
+    });
+
+    document.querySelectorAll("[data-win-lightbox]").forEach((el) => {
+      if (el.dataset.boundWinLb) return;
+      el.dataset.boundWinLb = "1";
+      el.addEventListener("click", () => {
+        window.openLightbox?.(el.dataset.winLightbox, el.dataset.lightboxTitle, el.dataset.lightboxCaption);
       });
     });
   }

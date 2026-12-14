@@ -133,20 +133,22 @@
 
     projectsGrid.innerHTML = list
       .map(
-        (p) => `
-        <article class="os-window project-card">
-          <div class="proj-banner">
+        (p, idx) => `
+        <article class="os-window project-split-card ${idx % 2 === 1 ? "split-reverse" : ""}">
+          <button type="button" class="split-media-wrap" data-lightbox="${p.image}" data-lightbox-title="${p.title}" data-lightbox-caption="${p.metrics}" aria-label="Preview ${p.title}">
+            <img src="${p.image}" alt="${p.title} live preview" loading="lazy" />
+            <span class="media-badge">Click to Zoom ↗</span>
+          </button>
+          <div class="split-content-wrap">
             <div class="proj-top-row">
               <span class="proj-cat-badge">${p.categories.join(" · ")}</span>
               <span class="proj-status">${p.status}</span>
             </div>
-            <h3>${p.title}</h3>
-          </div>
-          <div class="proj-card-body">
+            <h3 class="split-title">${p.title}</h3>
             <p class="proj-problem">${p.problem}</p>
             <div class="proj-metrics-pill">${p.metrics}</div>
             <div class="proj-stack">
-              ${p.stack.slice(0, 5).map((t) => `<span>${t}</span>`).join("")}
+              ${p.stack.slice(0, 6).map((t) => `<span>${t}</span>`).join("")}
             </div>
             <div class="proj-actions" style="flex-wrap:wrap">
               <button type="button" class="btn btn-primary btn-sm" data-open-project="${p.id}">Architecture &amp; Details</button>
@@ -161,6 +163,7 @@
     document.querySelectorAll("[data-open-project]").forEach((btn) => {
       btn.addEventListener("click", () => openProjectModal(btn.dataset.openProject));
     });
+    bindLightboxTriggers();
   }
 
   renderProjects(activeFilter);
@@ -276,6 +279,89 @@
       .join("");
   }
 
+  // Render Conducted Events & Conferences Showcase (Side-by-Side Photo + Highlights)
+  const eventsEl = document.getElementById("events-showcase");
+  if (eventsEl && data.conductedEvents) {
+    eventsEl.innerHTML = data.conductedEvents
+      .map(
+        (ev, idx) => `
+        <article class="os-window event-split-card ${idx % 2 === 1 ? "split-reverse" : ""}">
+          <div class="event-media-col">
+            <button type="button" class="split-media-wrap" data-lightbox="${ev.image}" data-lightbox-title="${ev.title}" data-lightbox-caption="${ev.org} — ${ev.summary}" aria-label="View photo for ${ev.title}">
+              <img src="${ev.image}" alt="${ev.title}" loading="lazy" />
+              <span class="media-badge">View Photo ↗</span>
+            </button>
+            ${
+              ev.secondaryImage
+                ? `<button type="button" class="event-thumb-btn" data-lightbox="${ev.secondaryImage}" data-lightbox-title="${ev.title} (Gallery)" data-lightbox-caption="${ev.org}">
+                     <img src="${ev.secondaryImage}" alt="${ev.title} extra photo" loading="lazy" />
+                     <span>+ More Photos</span>
+                   </button>`
+                : ""
+            }
+          </div>
+          <div class="split-content-wrap">
+            <div class="proj-top-row">
+              <span class="event-role-badge">${ev.badge}</span>
+              <span class="exp-period">${ev.date}</span>
+            </div>
+            <h3 class="split-title">${ev.title}</h3>
+            <div class="exp-org">${ev.org}</div>
+            <p class="proj-problem">${ev.summary}</p>
+            <div class="highlight-chips">
+              ${ev.highlights.map((h) => `<span class="highlight-chip">✦ ${h}</span>`).join("")}
+            </div>
+          </div>
+        </article>`
+      )
+      .join("");
+  }
+
+  // Render Verified Certificates Gallery
+  const certEl = document.getElementById("cert-gallery");
+  if (certEl && data.certificates) {
+    certEl.innerHTML = data.certificates
+      .map(
+        (c) => `
+        <article class="os-window cert-card">
+          <button type="button" class="cert-img-btn" data-lightbox="${c.image}" data-lightbox-title="${c.title}" data-lightbox-caption="${c.date} — ${c.summary}">
+            <img src="${c.image}" alt="${c.title}" loading="lazy" />
+            <span class="media-badge">Inspect Certificate ↗</span>
+          </button>
+          <div class="cert-card-body">
+            <span class="exp-period">${c.date}</span>
+            <h4>${c.title}</h4>
+            <p>${c.summary}</p>
+          </div>
+        </article>`
+      )
+      .join("");
+  }
+
+  // Lightbox Controller
+  window.openLightbox = function (src, title, caption) {
+    const img = document.getElementById("lightbox-img");
+    const tEl = document.getElementById("lightbox-title");
+    const cEl = document.getElementById("lightbox-caption");
+    if (!img) return;
+    img.src = src;
+    img.alt = title || "Preview";
+    if (tEl) tEl.textContent = title || "Image Preview";
+    if (cEl) cEl.textContent = caption || "";
+    window.openModal("image-modal");
+  };
+
+  function bindLightboxTriggers() {
+    document.querySelectorAll("[data-lightbox]").forEach((btn) => {
+      if (btn.dataset.lbBound) return;
+      btn.dataset.lbBound = "1";
+      btn.addEventListener("click", () => {
+        window.openLightbox(btn.dataset.lightbox, btn.dataset.lightboxTitle, btn.dataset.lightboxCaption);
+      });
+    });
+  }
+  bindLightboxTriggers();
+
   // -------------------------------------------------------
   // 8. MODALS, WINDOWS START MENU, CLOCK & CONTACT FORM
   // -------------------------------------------------------
@@ -303,7 +389,7 @@
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
-      ["project-modal", "terminal-modal"].forEach(window.closeModal);
+      ["project-modal", "terminal-modal", "image-modal"].forEach(window.closeModal);
     }
   });
 

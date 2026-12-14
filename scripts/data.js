@@ -112,6 +112,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "aegiskernel",
       title: "AegisKernel — Threat-Hunting & Kernel Deception",
+      image: "assets/projects/aegiskernel.png",
       categories: ["Security", "Research"],
       status: "Flagship · Active",
       github: "https://github.com/ManishPatil2005/AegisKernel",
@@ -144,6 +145,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "cloudsec-rag",
       title: "CloudSec-RAG — Multi-Cloud AI Security Engine",
+      image: "assets/projects/cloudsec-rag.png",
       categories: ["Security", "Cloud", "AI"],
       status: "B.Tech CSE · 28/28 Tests",
       github: "https://github.com/ManishPatil2005/cloudsec-rag",
@@ -172,6 +174,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "sahyog-vasp",
       title: "SAHYOG-VASP AI — Blockchain Forensics (SIH26182)",
+      image: "assets/projects/sahyog-vasp.png",
       categories: ["Security", "AI", "Web"],
       status: "SIH 2026 · 82/82 Pytest",
       github: "https://github.com/ManishPatil2005/sih26182-vasp-attribution",
@@ -200,6 +203,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "active-cloud-guard",
       title: "Active Cloud Guard — OSS Auditing Framework",
+      image: "assets/projects/active-cloud-guard.jpg",
       categories: ["Cloud", "Security", "Research"],
       status: "Honors Research · 3,480+ Tests",
       github: "https://github.com/ManishPatil2005/active-cloud-guard-honors",
@@ -228,6 +232,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "aws-vpc-peering",
       title: "AWS Dual-VPC Zero-Trust Peering Architecture",
+      image: "assets/projects/aws-vpc-peering.png",
       categories: ["Cloud", "Security"],
       status: "Production IaC · NIST 800-207",
       github: "https://github.com/ManishPatil2005/aws-vpc-peering-architecture",
@@ -251,6 +256,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "phishintel",
       title: "PhishIntel.ai — Zero-Network Phishing Intelligence",
+      image: "assets/projects/phishintel.png",
       categories: ["Security", "Web"],
       status: "Live · 30/30 CI Checks",
       github: "https://github.com/ManishPatil2005/phishing-url-awareness",
@@ -277,6 +283,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "city-wallet-mvp",
       title: "City Wallet MVP — Generative Demand-Steering",
+      image: "assets/projects/city-wallet-mvp.png",
       categories: ["Web", "AI"],
       status: "HackNation 2026 · GDPR Zero-PII",
       github: "https://github.com/ManishPatil2005/city-wallet-mvp",
@@ -302,6 +309,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "aurum",
       title: "AURUM — Adaptive Unified Routing for Urgent Medicine",
+      image: "assets/projects/aurum.png",
       categories: ["AI", "Web", "Research"],
       status: "Final Year Major Project · Live",
       github: "https://github.com/ManishPatil2005/AURUM",
@@ -327,6 +335,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "accessguard",
       title: "AccessGuard — Secure Authentication & Login Monitoring",
+      image: "assets/projects/accessguard.png",
       categories: ["Security", "Web"],
       status: "Live · Hardened Auth",
       github: "https://github.com/ManishPatil2005/accessguard",
@@ -415,6 +424,92 @@ window.PORTFOLIO_DATA = {
       type: "National & International Sports",
       title: "Shotokan Karate Gold & Bronze Medalist",
       desc: "Black Belt Dan-1 Instructor; National Gold (2016) & International Akshay Kumar Champ Bronze (2014)."
+    }
+  ],
+
+  conductedEvents: [
+    {
+      id: "swayambhu-techfeud",
+      badge: "CONDUCTED & LED",
+      date: "Feb 27, 2026",
+      title: "Tech Feud: Showdown at Swayambhu",
+      org: "Blackbox AI Mavericks Club (BAMC) · MGMU JNEC",
+      image: "assets/events/swayambhu-techfeud.jpg",
+      summary: "Conceptualized and led Swayambhu's flagship technical quiz showdown inside a packed CSE Seminar Hall — coordinating promotions, stage anchoring, rules, live scoring, and ₹5,000 prize distribution.",
+      highlights: ["Head / Event Coordinator", "Packed CSE Seminar Hall", "₹5,000 Prize Pool", "Cross-Team Ops"]
+    },
+    {
+      id: "tedx-mgmu",
+      badge: "CONDUCTED & MANAGED",
+      date: "Jan 3, 2026",
+      title: "TEDxMGMU X EMBER 2026",
+      org: "TEDxMGMU · Documentation & Management Coordinator",
+      image: "assets/events/tedx-mgmu-1.jpg",
+      secondaryImage: "assets/events/tedx-mgmu-2.jpg",
+      summary: "Directed institutional documentation architecture, faculty/venue clearances, speaker & dignitary desk operations, and real-time event-day coordination across the TEDxMGMU organizing team.",
+      highlights: ["Documentation Lead", "Speaker Desk Ops", "Clearances & Assets", "Event-Day Execution"]
+    },
+    {
+      id: "kubecon-india",
+      badge: "CONFERENCE ATTENDED",
+      date: "Aug 2025 · Hyderabad",
+      title: "KubeCon + CloudNativeCon India 2025",
+      org: "Cloud Native Computing Foundation (CNCF) · HICC",
+      image: "assets/events/kubecon-day1.jpg",
+      secondaryImage: "assets/events/kubecon-hall.jpg",
+      summary: "Attended technical deep-dives on Linux LSM-BPF kernel security, NVIDIA Cluster API, Zepto IDP, and production Kubernetes — publishing a 16-photo engineering wrap-up on LinkedIn.",
+      highlights: ["LSM-BPF Security", "Cloud-Native Infra", "16-Photo Wrap-Up", "Industry Networking"]
+    },
+    {
+      id: "apiconf-pune",
+      badge: "CONFERENCE ATTENDED",
+      date: "Sep 21, 2025 · Infosys Pune",
+      title: "The API Conf Pune 2025",
+      org: "Infosys Campus, Hinjewadi · 500+ Engineers",
+      image: "assets/events/apiconf-pune.jpg",
+      summary: "Explored LLM Jailbreaking defense, API gateway security, and AI agent tooling across sessions led by speakers from Postman, Apify, Civo, Cohesity, and Google.",
+      highlights: ["AI Jailbreaking", "500+ Attendees", "API Security", "Postman & Civo Talks"]
+    },
+    {
+      id: "cncf-pune",
+      badge: "MEETUP ATTENDED",
+      date: "Sep 20, 2025 · Calsoft Pune",
+      title: "CNCF Community Meetup Pune",
+      org: "Calsoft, Bavdhan · Kubernetes & AI Infra",
+      image: "assets/events/cncf-pune.jpg",
+      summary: "Engaged with cloud-native architects on Kubernetes Karpenter autoscaling and containerizing Hugging Face AI models with Docker & Kubernetes.",
+      highlights: ["Karpenter Autoscaling", "Containerized AI", "Docker & K8s", "Peer Networking"]
+    },
+    {
+      id: "industrial-visit",
+      badge: "INDUSTRIAL VISIT",
+      date: "Sep 11, 2025 · Chh. Sambhajinagar",
+      title: "Endress+Hauser Process Automation Tour",
+      org: "Endress+Hauser Group · Data Center & Plant Ops",
+      image: "assets/events/industrial-visit.jpg",
+      summary: "Inspected on-prem enterprise server racks, structured cabling, and industrial sensor telemetry rigs, and participated on mic during the engineering Q&A.",
+      highlights: ["On-Prem Server Racks", "Live Q&A on Mic", "Industrial Telemetry", "Enterprise Infra"]
+    }
+  ],
+
+  certificates: [
+    {
+      title: "SecurWires Technologies — Cadet Cybersecurity Intern",
+      date: "Feb – May 2026 · Certificate #STSL2026INT250",
+      image: "assets/events/securwires-cert.jpg",
+      summary: "Completed 3-month Cybersecurity, VAPT, API Security, GRC & AI/ML cohort, building AccessGuard."
+    },
+    {
+      title: "Unified Mentor — 6-Month Data Analyst Intern",
+      date: "Apr – Oct 2025 · ISO 9001:2015 Certified",
+      image: "assets/events/unified-mentor-real-cert.jpg",
+      summary: "Completed 6-month ML forecasting & financial ETL pipeline internship on live TCS.NS stock data."
+    },
+    {
+      title: "COEP Tech & IETE Pune — NLPC-25 National Competition",
+      date: "Apr 2025 · COEP Technological University",
+      image: "assets/events/nlpc-coep-cert.jpg",
+      summary: "Presented Automatic Paper Shredding Machine hardware prototype at National Level Project Competition."
     }
   ]
 };
