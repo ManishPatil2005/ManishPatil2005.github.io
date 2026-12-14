@@ -103,6 +103,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#events">Events</a>
         <a href="#github">GitHub</a>
         <a href="#cybersecurity">CyberSOC</a>
         <a href="#experience">Experience</a>
@@ -516,8 +517,23 @@
       </div>
     </section>
 
+    <!-- CONDUCTED EVENTS, CONFERENCES & FIELD HIGHLIGHTS SECTION -->
+    <section id="events" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">$ ls -la ~/highlights/events-and-talks</span>
+          <h2>Events Conducted, Conferences &amp; Leadership in Action</h2>
+          <p>Real moments from organizing tech events, coordinating TEDxMGMU, speaking at industrial visits, and attending India's top cloud-native &amp; security conferences.</p>
+        </div>
+
+        <div class="events-showcase" id="events-showcase">
+          <!-- Populated by app.js / data.js -->
+        </div>
+      </div>
+    </section>
+
     <!-- GITHUB LIVE DASHBOARD SECTION -->
-    <section id="github" class="section section-alt">
+    <section id="github" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">$ gh api users/ManishPatil2005</span>
@@ -560,7 +576,7 @@
     </section>
 
     <!-- CYBERSECURITY COMMAND CENTER SECTION -->
-    <section id="cybersecurity" class="section">
+    <section id="cybersecurity" class="section section-alt">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">$ sudo aegis-soc --dashboard</span>
@@ -657,7 +673,7 @@
     </section>
 
     <!-- EXPERIENCE & LEADERSHIP SECTION -->
-    <section id="experience" class="section section-alt">
+    <section id="experience" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">$ git log --graph --all --decorate</span>
@@ -672,7 +688,7 @@
     </section>
 
     <!-- ACHIEVEMENTS, CERTIFICATIONS & CONFERENCES -->
-    <section id="achievements" class="section">
+    <section id="achievements" class="section section-alt">
       <div class="container">
         <div class="section-header">
           <span class="section-tag">$ cat /var/log/achievements.json</span>
@@ -683,11 +699,19 @@
         <div class="achievements-grid" id="achievements-grid">
           <!-- Populated by data.js -->
         </div>
+
+        <div class="cert-showcase-head">
+          <h3>Verified Credentials &amp; Internship Certificates</h3>
+          <p>Click any certificate to inspect full-size proof.</p>
+        </div>
+        <div class="cert-gallery" id="cert-gallery">
+          <!-- Populated by app.js / data.js -->
+        </div>
       </div>
     </section>
 
     <!-- CONTACT & RECRUITER CTA SECTION -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
       <div class="container">
         <div class="os-window contact-window">
           <div class="win-titlebar">
@@ -796,6 +820,21 @@
         <button type="button" class="win-close-btn" data-close-modal="project-modal" aria-label="Close modal">×</button>
       </div>
       <div class="os-window-body modal-body" id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="image-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="modal-backdrop" data-close-modal="image-modal"></div>
+    <div class="modal-dialog lightbox-dialog os-window">
+      <div class="win-titlebar">
+        <span class="win-title" id="lightbox-title">Image Preview</span>
+        <button type="button" class="win-close-btn" data-close-modal="image-modal" aria-label="Close preview">×</button>
+      </div>
+      <div class="os-window-body lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
     </div>
   </div>
 
