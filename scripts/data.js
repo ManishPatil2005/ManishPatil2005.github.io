@@ -455,8 +455,8 @@ window.PORTFOLIO_DATA = {
       date: "Aug 2025 · Hyderabad",
       title: "KubeCon + CloudNativeCon India 2025",
       org: "Cloud Native Computing Foundation (CNCF) · HICC",
-      image: "assets/events/kubecon-day1.jpg",
-      secondaryImage: "assets/events/kubecon-hall.jpg",
+      image: "assets/events/kubecon-manish.jpg",
+      secondaryImage: "assets/events/kubecon-day1.jpg",
       summary: "Attended technical deep-dives on Linux LSM-BPF kernel security, NVIDIA Cluster API, Zepto IDP, and production Kubernetes — publishing a 16-photo engineering wrap-up on LinkedIn.",
       highlights: ["LSM-BPF Security", "Cloud-Native Infra", "16-Photo Wrap-Up", "Industry Networking"]
     },
