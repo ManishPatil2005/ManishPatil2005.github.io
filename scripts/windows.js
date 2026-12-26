@@ -98,7 +98,7 @@
           </button>
           <button type="button" class="win-folder-item" data-explorer-path="projects">
             <div class="win-icon win-icon-folder"></div>
-            <span>Projects (9)</span>
+            <span>Projects (11)</span>
           </button>
           <button type="button" class="win-folder-item" data-explorer-path="skills">
             <div class="win-icon win-icon-shield"></div>
@@ -119,7 +119,6 @@
             <p><strong>Full Name:</strong> ${data.profile.name}</p>
             <p><strong>Education:</strong> MGM University, JNEC College — B.Tech in Computer Science &amp; Engineering (Honors with Research, Expected 2027)</p>
             <p><strong>Location:</strong> ${data.profile.location}</p>
-            <p><strong>Phone:</strong> <a href="tel:+919503144155">${data.profile.phone}</a></p>
             <p><strong>Email:</strong> <a href="mailto:${data.profile.email}">${data.profile.email}</a></p>
             <p><strong>GitHub:</strong> <a href="https://github.com/${data.profile.github}" target="_blank" rel="noopener noreferrer">github.com/${data.profile.github}</a></p>
             <p><strong>LinkedIn:</strong> <a href="${data.profile.linkedin}" target="_blank" rel="noopener noreferrer">linkedin.com/in/manish-patil-b73b74283</a></p>

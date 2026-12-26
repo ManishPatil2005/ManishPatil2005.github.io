@@ -9,15 +9,14 @@ window.PORTFOLIO_DATA = {
     github: "ManishPatil2005",
     linkedin: "https://www.linkedin.com/in/manish-patil-b73b74283/",
     email: "manishpatiljnec05@gmail.com",
-    phone: "+91 9503144155",
     location: "Chh. Sambhajinagar, MH, India",
     roles: [
-      "AI Engineer & Software Engineer",
+      "Data Scientist & ML Engineer",
+      "GenAI Engineer (LangGraph · LangChain · MCP · Agents)",
       "AI in Cloud Security & Cybersecurity",
+      "Data Analyst (Python · Power BI · Excel · ETL)",
       "Vibe Coding with AI Agents (Build · Deploy · Secure)",
-      "Cybersecurity Researcher & DevSecOps",
-      "Cloud & eBPF Systems Builder",
-      "Technical Leader & Communicator"
+      "Software Engineer & Technical Leader"
     ]
   },
 
@@ -36,9 +35,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       year: "Apr – Oct 2025",
-      title: "Data Science Intern",
+      title: "Data Analyst / Data Science Intern (6 Months)",
       org: "Unified Mentor",
-      desc: "Built real-time stock market analysis & ML forecasting pipelines (Linear Regression, Random Forest, LSTM) on live TCS.NS financial feeds."
+      desc: "Built ETL pipelines, Power BI & Excel analytics dashboards, and ML forecasting models (Linear Regression, Random Forest, LSTM) on live TCS.NS financial data."
     },
     {
       year: "Feb – Oct 2026",
@@ -80,14 +79,24 @@ window.PORTFOLIO_DATA = {
       ]
     },
     {
-      category: "AI, Vibe Coding & Web Engineering",
+      category: "Data Science, ML & Analytics",
       items: [
-        { name: "LangChain, LangGraph, MCP & Multi-Agent Orchestration", level: 92 },
+        { name: "Python (Pandas, NumPy, Matplotlib, Seaborn)", level: 95 },
+        { name: "Machine Learning (Scikit-learn, Random Forest, LSTM)", level: 92 },
+        { name: "Microsoft Excel (Pivot Tables, Formulas, Dashboards)", level: 94 },
+        { name: "Power BI & Interactive Data Visualization", level: 92 },
+        { name: "ETL Pipelines, EDA & Statistical Modeling", level: 91 }
+      ]
+    },
+    {
+      category: "GenAI, Agents & Web Engineering",
+      items: [
+        { name: "LangGraph, LangChain, MCP & Multi-Agent Systems", level: 93 },
         { name: "AI in Cloud Security & Cybersecurity", level: 93 },
         { name: "Vibe Coding w/ AI Agents (Build, Deploy, Secure)", level: 94 },
         { name: "Prompt/Context Engg, LLM Guardrails & Evals", level: 91 },
         { name: "RAG / Graph-RAG (Ollama, Chroma)", level: 91 },
-        { name: "PyTorch Geometric & Z3 SMT", level: 84 },
+        { name: "PyTorch Geometric, Isolation Forest & Z3 SMT", level: 88 },
         { name: "Next.js 15 / React / FastAPI / Node.js", level: 90 }
       ]
     },
@@ -95,7 +104,7 @@ window.PORTFOLIO_DATA = {
       category: "Management, Office & Industry",
       items: [
         { name: "Project Management & Delivery", level: 92 },
-        { name: "MS Office Suite (Word, Excel, PowerPoint)", level: 94 },
+        { name: "MS Office Suite (Excel, Word, PowerPoint)", level: 95 },
         { name: "Technical Documentation & Reporting", level: 95 },
         { name: "Team Leadership & Communication", level: 93 },
         { name: "Cross-Tech Industry Adaptability", level: 92 }
@@ -104,8 +113,8 @@ window.PORTFOLIO_DATA = {
   ],
 
   radar: {
-    labels: ["Systems & Code", "Cybersecurity", "Cloud & DevOps", "AI & Data", "Leadership"],
-    values: [90, 93, 88, 89, 94]
+    labels: ["Data Science & ML", "GenAI & Agents", "Cybersecurity", "Cloud & DevOps", "Excel & Power BI"],
+    values: [93, 94, 93, 89, 94]
   },
 
   projects: [
@@ -113,7 +122,7 @@ window.PORTFOLIO_DATA = {
       id: "aegiskernel",
       title: "AegisKernel — Threat-Hunting & Kernel Deception",
       image: "assets/projects/aegiskernel.png",
-      categories: ["Security", "Research"],
+      categories: ["Security", "Data Science & ML", "GenAI", "Research"],
       status: "Flagship · Active",
       github: "https://github.com/ManishPatil2005/AegisKernel",
       liveDemo: "https://aegis-kernel-iota.vercel.app",
@@ -146,7 +155,7 @@ window.PORTFOLIO_DATA = {
       id: "cloudsec-rag",
       title: "CloudSec-RAG — Multi-Cloud AI Security Engine",
       image: "assets/projects/cloudsec-rag.png",
-      categories: ["Security", "Cloud", "AI"],
+      categories: ["Security", "Cloud", "GenAI"],
       status: "B.Tech CSE · 28/28 Tests",
       github: "https://github.com/ManishPatil2005/cloudsec-rag",
       liveDemo: "https://cloudsec-rag.vercel.app",
@@ -204,7 +213,7 @@ window.PORTFOLIO_DATA = {
       id: "active-cloud-guard",
       title: "Active Cloud Guard — OSS Auditing Framework",
       image: "assets/projects/active-cloud-guard.jpg",
-      categories: ["Cloud", "Security", "Research"],
+      categories: ["Cloud", "Security", "Data Science & ML", "Research"],
       status: "Honors Research · 3,480+ Tests",
       github: "https://github.com/ManishPatil2005/active-cloud-guard-honors",
       liveDemo: "https://github.com/ManishPatil2005/active-cloud-guard-honors#readme",
@@ -284,7 +293,7 @@ window.PORTFOLIO_DATA = {
       id: "city-wallet-mvp",
       title: "City Wallet MVP — Generative Demand-Steering",
       image: "assets/projects/city-wallet-mvp.png",
-      categories: ["Web", "AI"],
+      categories: ["Web", "GenAI"],
       status: "HackNation 2026 · GDPR Zero-PII",
       github: "https://github.com/ManishPatil2005/city-wallet-mvp",
       liveDemo: "https://city-wallet-mvp.vercel.app",
@@ -310,7 +319,7 @@ window.PORTFOLIO_DATA = {
       id: "aurum",
       title: "AURUM — Adaptive Unified Routing for Urgent Medicine",
       image: "assets/projects/aurum.png",
-      categories: ["AI", "Web", "Research"],
+      categories: ["Data Science & ML", "Web", "Research"],
       status: "Final Year Major Project · Live",
       github: "https://github.com/ManishPatil2005/AURUM",
       liveDemo: "https://aurum-omega-rose.vercel.app",
@@ -357,6 +366,66 @@ window.PORTFOLIO_DATA = {
         "Built a real-time admin audit dashboard for live login monitoring."
       ],
       lessons: "Baking rate-limiting and audit logging directly into the auth middleware eliminates blind spots."
+    },
+    {
+      id: "alphapulse",
+      title: "AlphaPulse — Quantitative Market Structure & Options Terminal",
+      image: "assets/projects/alphapulse.png",
+      categories: ["Data Science & ML", "Web", "Research"],
+      status: "Live on Vercel · IEEE Research",
+      github: "https://github.com/ManishPatil2005/alphapulse-stock-scanner",
+      liveDemo: "https://alphapulse-stock-scanner.vercel.app",
+      stack: ["Python", "FastAPI", "Pandas", "NumPy", "PyArrow/Parquet", "TradingView Charts", "Docker/K8s"],
+      metrics: "<15ms ticker search (5,000+ equities) · ~80% GZip reduction · Black-Scholes Greeks",
+      problem: "Retail traders lack explainable, institutional-grade market microstructure diagnostics grounded in Auction Market Theory without black-box buy/sell hype.",
+      architecture: `[yfinance / Angel One SmartAPI Live Feeds]
+          │
+          ▼  (Single-Flight Deduplication + Parquet Cache)
+[FastAPI Quantitative Engine (Pandas / NumPy)]
+          ├──▶ [AMT Profile: VAH, VAL, VPOC, DDAI, TPAM]
+          ├──▶ [Black-Scholes Greeks, Max Pain, PCR, OI Buildup]
+          └──▶ [AST Scanner + NLP Parser + Monte Carlo / Walk-Forward]
+          │
+          ▼
+[TradingView Lightweight Charts Terminal + Prometheus]`,
+      security: "Single-flight request deduplication, RBAC/multi-tenant auth modules, and deterministic non-advisory guardrails.",
+      achievements: [
+        "Engineered Auction Market Theory (VAH, VAL, VPOC, DDAI, TPAM) & Black-Scholes Greeks analytics.",
+        "Built AST visual scanner, NLP query parser, Monte Carlo simulator, and Walk-Forward backtester.",
+        "Achieved <15ms in-memory search across 5,000+ NSE/BSE/US equities with Docker, K8s & Prometheus support."
+      ],
+      lessons: "Pairing deterministic quantitative metrics with explainable IEEE-style documentation builds far more trust than opaque black-box signals."
+    },
+    {
+      id: "tcs-stock-data",
+      title: "TCS Stock Data — Live EDA & ML Forecasting Pipeline",
+      image: "assets/projects/tcs-stock-ml.svg",
+      categories: ["Data Science & ML", "Research"],
+      status: "Unified Mentor Internship · Colab Live",
+      github: "https://github.com/ManishPatil2005/tcs-stock-data-live-latest",
+      liveDemo: "https://colab.research.google.com/github/ManishPatil2005/tcs-stock-data-live-latest/blob/main/notebooks/03_tcs_stock_one_click_colab.ipynb",
+      stack: ["Python", "Pandas", "NumPy", "Scikit-learn", "TensorFlow LSTM", "Matplotlib/Seaborn", "yfinance"],
+      metrics: "3 ML Models (Linear Regression · Random Forest · 2-Layer LSTM) · 80/20 Chronological Split",
+      problem: "Financial time-series forecasting often suffers from look-ahead leakage and lacks end-to-end live data ingestion paired with interpretable EDA.",
+      architecture: `[Live TCS.NS Feed (yfinance) + Historical CSV]
+          │
+          ▼
+[Pandas / NumPy Feature Engineering]
+(Calendar, Lag 1/3/7, MA_7, MA_30, Volatility STD_7/30, Daily Return)
+          │
+          ├──▶ [Linear Regression (Baseline)]
+          ├──▶ [Random Forest Regressor (100 Trees + Feature Importance)]
+          └──▶ [2-Layer LSTM (60-Day Rolling Window)]
+          │
+          ▼
+[MAE · RMSE · R² Evaluation + Seaborn EDA & MA Crossover Signals]`,
+      security: "Strict 80/20 chronological train/test split prevents look-ahead data leakage; reproducible MIT-licensed pipeline.",
+      achievements: [
+        "Benchmarked Linear Regression, Random Forest (100 trees), and 2-Layer LSTM on live TCS.NS stock data.",
+        "Engineered lag, moving average, rolling volatility, and price-range features with MAE/RMSE/R² metrics.",
+        "Packaged modular src/ pipeline with Matplotlib/Seaborn EDA and one-click Google Colab execution."
+      ],
+      lessons: "Chronological splitting and feature importance inspection are critical to avoid overestimating accuracy on financial time series."
     }
   ],
 
@@ -374,10 +443,10 @@ window.PORTFOLIO_DATA = {
       desc: "Completed internship performing Vulnerability Assessment & Penetration Testing (VAPT), SIEM log correlation, threat hunting, and incident response documentation."
     },
     {
-      period: "Apr 2025 – Oct 2025 · Completed",
-      role: "Data Science Intern",
+      period: "Apr 2025 – Oct 2025 · Completed (6 Months)",
+      role: "Data Analyst / Data Science Intern",
       org: "Unified Mentor",
-      desc: "Completed internship building a real-time stock market analysis and ML forecasting pipeline (Linear Regression, Random Forest, LSTM) on live TCS.NS financial data using yfinance."
+      desc: "Completed 6-month Data Science & Analytics internship: built Python/Pandas ETL pipelines, Microsoft Excel & Power BI executive dashboards, and Machine Learning forecasting models (Linear Regression, Random Forest, LSTM) on live TCS.NS financial data."
     },
     {
       period: "2025 – 2026",

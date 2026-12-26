@@ -128,7 +128,7 @@
           "  /whoami | /details  - Personal details, education & credentials",
           "  /journey            - Engineering, internship & leadership timeline",
           "  /events             - Events conducted, conferences & highlights",
-          "  /projects           - List all 9 flagship projects",
+          "  /projects           - List all 11 flagship projects",
           "  /cat <project-id>   - Inspect full architecture & security (e.g. /cat aegiskernel)",
           "  /view <id>          - Open live project or event photo preview (e.g. /view swayambhu)",
           "  /skills             - Programming, Cybersecurity, Cloud, AI & Management",
@@ -137,7 +137,7 @@
           "  /nmap               - Simulated security posture scan",
           "  /ebpf-status        - Kernel telemetry & AegisKernel status",
           "  /resume             - View Manish_Patil_Resume.pdf",
-          "  /contact            - Phone, Email, LinkedIn, GitHub",
+          "  /contact            - Email, LinkedIn, GitHub",
           "  /theme <name>       - Switch theme: mac | windows | linux",
           "  /clear              - Clear terminal"
         ].join("\n"),
@@ -145,7 +145,6 @@
         `Name      : ${data.profile.name}\n` +
         `Education : MGM University, JNEC College — B.Tech in Computer Science & Engineering (Honors with Research, Expected 2027)\n` +
         `Location  : ${data.profile.location}\n` +
-        `Phone     : ${data.profile.phone}\n` +
         `Email     : ${data.profile.email}\n` +
         `GitHub    : https://github.com/${data.profile.github}\n` +
         `LinkedIn  : ${data.profile.linkedin}\n` +
@@ -183,7 +182,6 @@
         "[OK] RFC 6962 HMAC-SHA256 audit log verified",
       contact: () =>
         `Email   : ${data.profile.email}\n` +
-        `Phone   : ${data.profile.phone}\n` +
         `GitHub  : https://github.com/${data.profile.github}\n` +
         `LinkedIn: ${data.profile.linkedin}`
     };
